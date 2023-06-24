@@ -37,13 +37,6 @@ make test TEST="micro:java.lang.StringBuilders.toStringCharWithInt*"
 +Integers.toStringBig     500  avgt   15   4.873 ± 0.049  us/op
 ```
 
-* StringBuilders.toStringCharWithInt8 (-34.72%)
-``` diff
- Benchmark                                Mode  Cnt     Score     Error  Units
--StringBuilders.toStringCharWithInt8      avgt   15    67.145 ±  25.371  ns/op
-+StringBuilders.toStringCharWithInt8      avgt   15   102.857 ±  0.647  ns/op
-```
-
 * StringBuilders.toStringCharWithIntTiny (-30.62%)
 ``` diff
  Benchmark                               Mode  Cnt     Score     Error  Units
@@ -181,13 +174,6 @@ cpu : aliyun yitian 710 (aarch64)
 +Integers.toStringBig     500  avgt   15   8.286 ± 0.291  us/op
 ```
 
-* StringBuilders.toStringCharWithInt8 (-43.22%)
-``` diff
- Benchmark                            Mode  Cnt   Score   Error  Units
--StringBuilders.toStringCharWithInt8  avgt   15  53.415 ± 0.844  ns/op
-+StringBuilders.toStringCharWithInt8  avgt   15  94.085 ± 1.750  ns/op
-```
-
 * StringBuilders.toStringCharWithIntTiny (-35.30%)
 ``` diff
  Benchmark                               Mode  Cnt  Score     Error  Units
@@ -231,13 +217,6 @@ cpu : RK3588 (aarch64)
  Benchmark             (size)  Mode  Cnt   Score   Error  Units
 -Integers.toStringBig     500  avgt   15  20.530 ± 0.219  us/op
 +Integers.toStringBig     500  avgt   15  12.449 ± 0.188  us/op
-```
-
-* StringBuilders.toStringCharWithInt8 (-41.03%)
-``` diff
- Benchmark                            Mode  Cnt   Score   Error  Units
--StringBuilders.toStringCharWithInt8  avgt   15  94.198 ± 2.066  ns/op
-+StringBuilders.toStringCharWithInt8  avgt   15  159.761 ± 2.661  ns/op
 ```
 
 * StringBuilders.toStringCharWithIntTiny (-26.42%)
