@@ -36,29 +36,32 @@ make test TEST="micro:java.lang.Integers.toStringBig"
 +Integers.toStringBig     500  avgt   15   4.873 ± 0.049  us/op
 ```
 
-# 4. aliyun_ecs_c8i.xlarge
+# 4. [aliyun_c8i.xlarge](https://help.aliyun.com/document_detail/25378.html#c8i)
+cpu : intel xeon sapphire rapids (x64)
 
-* Integers.toStringTiny (+25.35%)
+* Integers.toStringTiny (+6.73%)
 ``` diff
  Benchmark              (size)  Mode  Cnt  Score   Error  Units
 -Integers.toStringTiny     500  avgt   15  3.770 ± 0.060  us/op
-+
++Integers.toStringTiny     500  avgt   15  3.532 ± 0.074  us/op
 ```
 
-* Integers.toStringSmall (+38.20%)
+* Integers.toStringSmall (+22.41%)
 ``` diff
  Benchmark               (size)  Mode  Cnt  Score   Error  Units
 -Integers.toStringSmall     500  avgt   15  4.708 ± 0.013  us/op
++Integers.toStringSmall     500  avgt   15  3.846 ± 0.019  us/op
 ```
 
-* Integers.toStringBig (+48.78%) 
+* Integers.toStringBig (+30.98%) 
 ``` diff
  Benchmark             (size)  Mode  Cnt  Score   Error  Units
 -Integers.toStringBig     500  avgt   15  6.747 ± 0.018  us/op
-+
++Integers.toStringBig     500  avgt   15  5.151 ± 0.018  us/op
 ```
 
-# 5. aliyun_ecs_c8a.xlarge
+# 5. [aliyun_c8a.xlarge](https://help.aliyun.com/document_detail/25378.html#c8a)
+cpu : amd epc genoa (x64)
 
 * Integers.toStringTiny (+3.10%)
 ``` diff
@@ -81,7 +84,8 @@ make test TEST="micro:java.lang.Integers.toStringBig"
 +Integers.toStringBig     500  avgt   15  4.988 ± 0.024  us/op
 ```
 
-# 6. aliyun_ecs_c8y.xlarge
+# 6. [aliyun_c8y.xlarge](https://help.aliyun.com/document_detail/25378.html#c8y)
+cpu : aliyun yitian 710 (aarch64)
 
 * Integers.toStringTiny (-11.37%)
 ``` diff
@@ -104,7 +108,8 @@ make test TEST="micro:java.lang.Integers.toStringBig"
 +Integers.toStringBig     500  avgt   15   8.286 ± 0.291  us/op
 ```
 
-# 7. Orange Pi 5 Plus
+# 7. [Orange Pi 5 Plus](http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5-plus.html)
+cpu : RK3588 (aarch64)
 
 * Integers.toStringTiny (-11.14%)
 ``` diff
