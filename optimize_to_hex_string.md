@@ -1,4 +1,4 @@
-# Commands
+# 1. Commands
 
 ```
 git clone https://github.com/wenshao/jdk
@@ -17,42 +17,6 @@ make test TEST="micro:java.lang.Integers.toHexStringBig"
 
 * branch https://github.com/wenshao/jdk/tree/optimize_to_hex_string
 
-# 1. MacBook Pro M1 Max
-
-* Longs.toHexStringSmall (+126.20%)
-``` diff
- Benchmark               (size)  Mode  Cnt  Score   Error  Units
--Longs.toHexStringSmall     500  avgt   15  4.488 ± 0.335  us/op
-+Longs.toHexStringSmall     500  avgt   15  1.984 ± 0.013  us/op
-```
-
-* Longs.toHexStringBig (+175.08%)
-``` diff
- Benchmark             (size)  Mode  Cnt  Score   Error  Units
--Longs.toHexStringBig     500  avgt   15  7.686 ± 2.097  us/op
-+Longs.toHexStringBig     500  avgt   15  2.794 ± 0.013  us/op
-```
-
-* Integers.toHexStringTiny (+70.03%)
-``` diff
- Benchmark                 (size)  Mode  Cnt  Score   Error  Units
--Integers.toHexStringTiny     500  avgt   15  3.416 ± 0.101  us/op
-+Integers.toHexStringTiny     500  avgt   15  2.009 ± 0.141  us/op
-```
-
-* Integers.toHexStringSmall (+149.67%)
-``` diff
- Benchmark                  (size)  Mode  Cnt  Score   Error  Units
--Integers.toHexStringSmall     500  avgt   15  5.408 ± 0.855  us/op
-+Integers.toHexStringSmall     500  avgt   15  2.166 ± 0.408  us/op
-```
-
-* Integers.toHexStringBig + (708.08%)
-``` diff
- Benchmark                (size)  Mode  Cnt   Score   Error  Units
--Integers.toHexStringBig     500  avgt   15  14.885 ± 1.780  us/op
-+Integers.toHexStringBig     500  avgt   15  1.842 ± 0.006  us/op
-```
 
 # 2. MacBookPro M1 Pro
 
