@@ -1,4 +1,4 @@
-# Commands
+# 1. Commands
 
 ```
 git clone https://github.com/wenshao/jdk
@@ -36,7 +36,7 @@ make test TEST="micro:java.lang.Integers.toStringBig"
 +Integers.toStringBig     500  avgt   15   4.873 ± 0.049  us/op
 ```
 
-# 4. [aliyun_c8i.xlarge](https://help.aliyun.com/document_detail/25378.html#c8i)
+# 3. [aliyun_c8i.xlarge](https://help.aliyun.com/document_detail/25378.html#c8i)
 cpu : intel xeon sapphire rapids (x64)
 
 * Integers.toStringTiny (+6.73%)
@@ -60,7 +60,7 @@ cpu : intel xeon sapphire rapids (x64)
 +Integers.toStringBig     500  avgt   15  5.151 ± 0.018  us/op
 ```
 
-# 5. [aliyun_c8a.xlarge](https://help.aliyun.com/document_detail/25378.html#c8a)
+# 4. [aliyun_c8a.xlarge](https://help.aliyun.com/document_detail/25378.html#c8a)
 cpu : amd epc genoa (x64)
 
 * Integers.toStringTiny (+3.10%)
@@ -84,7 +84,7 @@ cpu : amd epc genoa (x64)
 +Integers.toStringBig     500  avgt   15  4.988 ± 0.024  us/op
 ```
 
-# 6. [aliyun_c8y.xlarge](https://help.aliyun.com/document_detail/25378.html#c8y)
+# 5. [aliyun_c8y.xlarge](https://help.aliyun.com/document_detail/25378.html#c8y)
 cpu : aliyun yitian 710 (aarch64)
 
 * Integers.toStringTiny (-11.37%)
@@ -108,7 +108,7 @@ cpu : aliyun yitian 710 (aarch64)
 +Integers.toStringBig     500  avgt   15   8.286 ± 0.291  us/op
 ```
 
-# 7. [Orange Pi 5 Plus](http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5-plus.html)
+# 6. [Orange Pi 5 Plus](http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5-plus.html)
 cpu : RK3588 (aarch64)
 
 * Integers.toStringTiny (-11.14%)
