@@ -59,7 +59,7 @@ StringBuilders.toStringCharWithInt8      avgt   15    14.147 ±  0.107  ns/op
 ```
 
 * StringBuilders.toStringCharWithIntBig (+46.30%)
-```
+``` diff
  Benchmark                                Mode  Cnt    Score     Error  Units
 -StringBuilders.toStringCharWithIntBig    avgt   15  6470.144 ± 255.504  ns/op
 +StringBuilders.toStringCharWithIntBig    avgt   15  4422.480 ± 18.456  ns/op
@@ -215,7 +215,7 @@ cpu : aliyun yitian 710 (aarch64)
 ```
 
 * StringBuilders.toStringCharWithIntBig (+49.96%)
-```
+``` diff
  Benchmark                                Mode  Cnt      Score     Error  Units
 -StringBuilders.toStringCharWithIntBig    avgt   15  11493.624 ± 358.937  ns/op
 +StringBuilders.toStringCharWithIntBig    avgt   15   7663.963 ± 19.230  ns/op
@@ -247,28 +247,28 @@ cpu : RK3588 (aarch64)
 ```
 
 * StringBuilders.toStringCharWithInt8 (+95.97%)
-```
+``` diff
  Benchmark                                Mode  Cnt      Score     Error  Units
 -StringBuilders.toStringCharWithInt8      avgt   15     95.399 ±   2.568  ns/op
 +StringBuilders.toStringCharWithInt8      avgt   15     48.680 ±   1.054  ns/op
 ```
 
 * StringBuilders.toStringCharWithIntTiny (+11.49%)
-```
+``` diff
  Benchmark                                Mode  Cnt      Score     Error  Units
 -StringBuilders.toStringCharWithIntTiny   avgt   15   4715.996 ± 106.712  ns/op
 +StringBuilders.toStringCharWithIntTiny   avgt   15   4229.725 ±  60.745  ns/op
 ```
 
 * StringBuilders.toStringCharWithIntSmall (+63.46%)
-```
+``` diff
  Benchmark                                Mode  Cnt      Score     Error  Units
 -StringBuilders.toStringCharWithIntSmall  avgt   15   12202.075 ± 106.712  ns/op
 +StringBuilders.toStringCharWithIntSmall  avgt   15    7464.643 ±  98.925  ns/op
 ```
 
 * StringBuilders.toStringCharWithIntSmall (+45.28%)
-```
+``` diff
  Benchmark                                Mode  Cnt      Score     Error  Units
 -StringBuilders.toStringCharWithIntBig    avgt   15  21904.673 ± 901.208  ns/op
 +StringBuilders.toStringCharWithIntBig    avgt   15  15076.684 ± 232.450  ns/op
