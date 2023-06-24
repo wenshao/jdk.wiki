@@ -16,8 +16,6 @@ make test TEST="micro:java.lang.Integers.toHexStringSmall"
 make test TEST="micro:java.lang.Integers.toHexStringBig"
 ```
 
-* branch https://github.com/wenshao/jdk/tree/optimize_to_hex_string
-
 
 # 2. MacBookPro M1 Pro
 
