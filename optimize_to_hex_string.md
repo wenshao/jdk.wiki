@@ -91,44 +91,8 @@ make test TEST="micro:java.lang.Integers.toHexStringBig"
 +Integers.toHexStringBig     500  avgt   15  2.139 ± 0.360  us/op
 ```
 
-# 3. MacBook 2016 i9
-
-* Longs.toHexStringSmall (+31.27%)
-``` diff
- Benchmark               (size)  Mode  Cnt  Score   Error  Units
--Longs.toHexStringSmall     500  avgt   15  4.218 ± 0.054  us/op
-+Longs.toHexStringSmall     500  avgt   15  3.213 ± 0.109  us/op
-```
-
-* Longs.toHexStringBig (+56.08%)
-``` diff
- Benchmark             (size)  Mode  Cnt  Score   Error  Units
--Longs.toHexStringBig     500  avgt   15  6.231 ± 0.095  us/op
-+Longs.toHexStringBig     500  avgt   15  3.992 ± 0.042  us/op
-```
-
-* Integers.toHexStringTiny (+81.38%)
-``` diff
- Benchmark                 (size)  Mode  Cnt  Score   Error  Units
--Integers.toHexStringTiny     500  avgt   15  3.965 ± 0.040  us/op
-+Integers.toHexStringTiny     500  avgt   15  2.186 ± 0.024  us/op
-```
-
-* Integers.toHexStringSmall (+82.45%)
-``` diff
- Benchmark                  (size)  Mode  Cnt  Score   Error  Units
--Integers.toHexStringSmall     500  avgt   15  4.264 ± 0.043  us/op
-+Integers.toHexStringSmall     500  avgt   15  2.337 ± 0.026  us/op
-```
-
-* Integers.toHexStringBig (+95.43%)
-``` diff
- Benchmark                (size)  Mode  Cnt  Score   Error  Units
--Integers.toHexStringBig     500  avgt   15  5.568 ± 0.103  us/op
-+Integers.toHexStringBig     500  avgt   15  2.849 ± 0.033  us/op
-```
-
-# 4. aliyun_ecs_c8i.xlarge
+# 3. [aliyun_c8i.xlarge](https://help.aliyun.com/document_detail/25378.html#c8i)
+cpu : intel xeon sapphire rapids (x64)
 
 * Longs.toHexStringSmall (+32.54%)
 ``` diff
@@ -165,7 +129,8 @@ make test TEST="micro:java.lang.Integers.toHexStringBig"
 +Integers.toHexStringBig     500  avgt   15  3.530 ± 0.011  us/op
 ```
 
-# 5. aliyun_ecs_c8a.xlarge
+# 4. [aliyun_c8a.xlarge](https://help.aliyun.com/document_detail/25378.html#c8a)
+cpu : amd epc genoa (x64)
 
 * Longs.toHexStringSmall (+85.68%)
 ``` diff
@@ -202,7 +167,8 @@ make test TEST="micro:java.lang.Integers.toHexStringBig"
 +Integers.toHexStringBig     500  avgt   15  2.684 ± 0.004  us/op
 ```
 
-# 6. aliyun_ecs_c8y.xlarge
+# 5. [aliyun_c8y.xlarge](https://help.aliyun.com/document_detail/25378.html#c8y)
+cpu : aliyun yitian 710 (aarch64)
 
 * Longs.toHexStringSmall (+1.29%)
 ``` diff
@@ -239,7 +205,8 @@ make test TEST="micro:java.lang.Integers.toHexStringBig"
 +Integers.toHexStringBig     500  avgt   15  6.071 ± 0.276  us/op
 ```
 
-# 7. Orange Pi 5 Plus
+# 6. [Orange Pi 5 Plus](http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5-plus.html)
+cpu : RK3588 (aarch64)
 
 * Longs.toHexStringSmall (+28.66%)
 ``` diff
