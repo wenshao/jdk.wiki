@@ -37,25 +37,32 @@ make test TEST="micro:java.lang.StringBuilders.toStringCharWithInt*"
 +Integers.toStringBig     500  avgt   15   4.873 ± 0.049  us/op
 ```
 
-* StringBuilders.toStringCharWithIntTiny (-30.62%)
+* StringBuilders.toStringCharWithInt8 (+843.48%)
+``` diff
+ Benchmark                               Mode  Cnt     Score     Error  Units
+StringBuilders.toStringCharWithInt8      avgt   15   133.475 ±  81.002  ns/op
+StringBuilders.toStringCharWithInt8      avgt   15    14.147 ±  0.107  ns/op
+```
+
+* StringBuilders.toStringCharWithIntTiny (+1.34%)
 ``` diff
  Benchmark                               Mode  Cnt     Score     Error  Units
 -StringBuilders.toStringCharWithIntTiny  avgt   15   1512.647 ±  25.371  ns/op
-+StringBuilders.toStringCharWithIntTiny  avgt   15   2181.223 ±  0.647  ns/op
++StringBuilders.toStringCharWithIntTiny   avgt   15  1492.610 ±  4.067  ns/op
 ```
 
-* StringBuilders.toStringCharWithIntSmall (+50.56%)
+* StringBuilders.toStringCharWithIntSmall (+78.29%)
 ``` diff
  Benchmark                               Mode  Cnt     Score     Error  Units
 -StringBuilders.toStringCharWithIntSmall avgt   15   4068.938 ±  25.371  ns/op
-+StringBuilders.toStringCharWithIntSmall avgt   15   2702.528 ±  0.647  ns/op
++StringBuilders.toStringCharWithIntSmall  avgt   15  2282.172 ±  7.191  ns/op
 ```
 
-* StringBuilders.toStringCharWithIntBig (+44.92%)
+* StringBuilders.toStringCharWithIntBig (+46.30%)
 ```
  Benchmark                                Mode  Cnt    Score     Error  Units
 -StringBuilders.toStringCharWithIntBig    avgt   15  6470.144 ± 255.504  ns/op
-+StringBuilders.toStringCharWithIntBig    avgt   15  4464.548 ±  32.552  ns/op
++StringBuilders.toStringCharWithIntBig    avgt   15  4422.480 ± 18.456  ns/op
 ```
 
 # 3. [aliyun_c8i.xlarge](https://help.aliyun.com/document_detail/25378.html#c8i)
@@ -81,28 +88,33 @@ cpu : intel xeon sapphire rapids (x64)
 -Integers.toStringBig     500  avgt   15  6.747 ± 0.018  us/op
 +Integers.toStringBig     500  avgt   15  5.151 ± 0.018  us/op
 ```
+* StringBuilders.toStringCharWithInt8 (+108.39%)
+``` diff
+ Benchmark                                Mode  Cnt     Score    Error  Units
+-StringBuilders.toStringCharWithInt8      avgt   15    88.928 ±  1.044  ns/op
++StringBuilders.toStringCharWithInt8      avgt   15    42.672 ±  18.380  ns/op
+```
 
-* StringBuilders.toStringCharWithIntTiny (-23.82%)
+* StringBuilders.toStringCharWithIntTiny (-26.70%)
 ``` diff
  Benchmark                                Mode  Cnt     Score    Error  Units
 -StringBuilders.toStringCharWithIntTiny   avgt   15  1761.961 ± 44.235  ns/op
-+StringBuilders.toStringCharWithIntTiny   avgt   15  2313.195 ±  6.703  ns/op
++StringBuilders.toStringCharWithIntTiny   avgt   15  2403.880 ±  1.777  ns/op
 ```
 
-* StringBuilders.toStringCharWithIntSmall (+48.87%)
+* StringBuilders.toStringCharWithIntSmall (+128.36%)
 ``` diff
  Benchmark                                Mode  Cnt     Score    Error  Units
--StringBuilders.toStringCharWithIntSmall   avgt   15  5652.977 ± 44.235  ns/op
-+StringBuilders.toStringCharWithIntSmall   avgt   15  3797.070 ±  6.703  ns/op
+-StringBuilders.toStringCharWithIntSmall  avgt   15  5652.977 ± 44.235  ns/op
++StringBuilders.toStringCharWithIntTiny   avgt   15  2475.726 ±   6.171  ns/op
 ```
 
-* StringBuilders.toStringCharWithIntSmall (+33.03%)
+* StringBuilders.toStringCharWithIntBig (+65.85%)
 ``` diff
  Benchmark                                Mode  Cnt     Score    Error  Units
--StringBuilders.toStringCharWithIntBig   avgt   15  9861.697 ± 44.235  ns/op
-+StringBuilders.toStringCharWithIntBig   avgt   15  7412.877 ±  6.703  ns/op
+-StringBuilders.toStringCharWithIntBig    avgt   15  9861.697 ± 44.235  ns/op
++StringBuilders.toStringCharWithIntBig    avgt   15  5945.903 ± 41.018  ns/op
 ```
-
 
 # 4. [aliyun_c8a.xlarge](https://help.aliyun.com/document_detail/25378.html#c8a)
 cpu : amd epc genoa (x64)
@@ -126,6 +138,13 @@ cpu : amd epc genoa (x64)
  Benchmark             (size)  Mode  Cnt  Score   Error  Units
 -Integers.toStringBig     500  avgt   15  6.759 ± 0.008  us/op
 +Integers.toStringBig     500  avgt   15  4.988 ± 0.024  us/op
+```
+
+* StringBuilders.toStringCharWithInt8 (+34.23%)
+``` diff
+ Benchmark                                Mode  Cnt     Score    Error  Units
+-StringBuilders.toStringCharWithInt8      avgt   15    93.225 ±   2.948  ns/op
++StringBuilders.toStringCharWithInt8      avgt   15    69.449 ±  0.249  ns/op
 ```
 
 * StringBuilders.toStringCharWithIntTiny (-19.25%)
@@ -174,26 +193,34 @@ cpu : aliyun yitian 710 (aarch64)
 +Integers.toStringBig     500  avgt   15   8.286 ± 0.291  us/op
 ```
 
-* StringBuilders.toStringCharWithIntTiny (-35.30%)
+* StringBuilders.toStringCharWithInt8 (+52.14%)
 ``` diff
- Benchmark                               Mode  Cnt  Score     Error  Units
--StringBuilders.toStringCharWithIntTiny  avgt   15  2359.117 ± 0.844  ns/op
-+StringBuilders.toStringCharWithIntTiny  avgt   15  3646.307 ± 1.750  ns/op
+ Benchmark                                Mode  Cnt    Score     Error  Units
+-StringBuilders.toStringCharWithInt8      avgt   15    52.941 ±  0.702  ns/op
++StringBuilders.toStringCharWithInt8      avgt   15    34.797 ±  0.710  ns/op
 ```
 
-* StringBuilders.toStringCharWithIntSmall (+28.31%)
+* StringBuilders.toStringCharWithIntTiny (+2.47%)
+``` diff
+ Benchmark                                Mode  Cnt  Score      Error  Units
+-StringBuilders.toStringCharWithIntTiny   avgt   15  2359.117 ±  0.844  ns/op
++StringBuilders.toStringCharWithIntTiny   avgt   15  2302.186 ± 16.912  ns/op
+```
+
+* StringBuilders.toStringCharWithIntSmall (+65.96%)
 ``` diff
  Benchmark                                Mode  Cnt  Score     Error  Units
 -StringBuilders.toStringCharWithIntSmall  avgt   15  6242.325 ± 0.844  ns/op
-+StringBuilders.toStringCharWithIntSmall  avgt   15  4864.715 ± 1.750  ns/op
++StringBuilders.toStringCharWithIntSmall  avgt   15  3761.145 ± 13.836  ns/op
 ```
 
-* StringBuilders.toStringCharWithIntBig (+41.51%)
+* StringBuilders.toStringCharWithIntBig (+49.96%)
 ```
  Benchmark                                Mode  Cnt      Score     Error  Units
 -StringBuilders.toStringCharWithIntBig    avgt   15  11493.624 ± 358.937  ns/op
-+StringBuilders.toStringCharWithIntBig    avgt   15  8122.043 ± 37.998  ns/op
++StringBuilders.toStringCharWithIntBig    avgt   15   7663.963 ± 19.230  ns/op
 ```
+
 
 # 6. [Orange Pi 5 Plus](http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5-plus.html)
 cpu : RK3588 (aarch64)
@@ -219,23 +246,31 @@ cpu : RK3588 (aarch64)
 +Integers.toStringBig     500  avgt   15  12.449 ± 0.188  us/op
 ```
 
-* StringBuilders.toStringCharWithIntTiny (-26.42%)
+* StringBuilders.toStringCharWithInt8 (+95.97%)
+```
+ Benchmark                                Mode  Cnt      Score     Error  Units
+-StringBuilders.toStringCharWithInt8      avgt   15     95.399 ±   2.568  ns/op
++StringBuilders.toStringCharWithInt8      avgt   15     48.680 ±   1.054  ns/op
+```
+
+* StringBuilders.toStringCharWithIntTiny (+11.49%)
 ```
  Benchmark                                Mode  Cnt      Score     Error  Units
 -StringBuilders.toStringCharWithIntTiny   avgt   15   4715.996 ± 106.712  ns/op
-+StringBuilders.toStringCharWithIntTiny   avgt   15   6409.701 ±  50.976  ns/op
++StringBuilders.toStringCharWithIntTiny   avgt   15   4229.725 ±  60.745  ns/op
 ```
 
-* StringBuilders.toStringCharWithIntSmall (+33.14%)
+* StringBuilders.toStringCharWithIntSmall (+63.46%)
 ```
- Benchmark                                 Mode  Cnt      Score     Error  Units
--StringBuilders.toStringCharWithIntSmall   avgt   15   12202.075 ± 106.712  ns/op
-+StringBuilders.toStringCharWithIntSmall   avgt   15    9164.212 ±  50.976  ns/op
+ Benchmark                                Mode  Cnt      Score     Error  Units
+-StringBuilders.toStringCharWithIntSmall  avgt   15   12202.075 ± 106.712  ns/op
++StringBuilders.toStringCharWithIntSmall  avgt   15    7464.643 ±  98.925  ns/op
 ```
 
-* StringBuilders.toStringCharWithIntSmall (+38.60%)
+* StringBuilders.toStringCharWithIntSmall (+45.28%)
 ```
  Benchmark                                Mode  Cnt      Score     Error  Units
 -StringBuilders.toStringCharWithIntBig    avgt   15  21904.673 ± 901.208  ns/op
-+StringBuilders.toStringCharWithIntBig    avgt   15  15804.022 ± 248.270  ns/op
++StringBuilders.toStringCharWithIntBig    avgt   15  15076.684 ± 232.450  ns/op
 ```
+
