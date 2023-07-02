@@ -23,13 +23,13 @@ make test TEST="micro:java.lang.StringUpperLower.*"
 -StringUpperLower.upperToLower  avgt   15  32.310 ± 0.033  ns/op
 -StringUpperLower.upperToUpper  avgt   15  42.053 ± 0.341  ns/op
 
-+Benchmark                      Mode  Cnt   Score   Error  Units (PR)
-+StringUpperLower.lowerToLower  avgt   15  21.479 ± 0.046  ns/op (+26.54%)
-+StringUpperLower.lowerToUpper  avgt   15  46.519 ± 0.115  ns/op (+1.45%)
-+StringUpperLower.mixedToLower  avgt   15  31.985 ± 0.049  ns/op (+1%)
-+StringUpperLower.mixedToUpper  avgt   15  42.131 ± 0.572  ns/op (+4.44%)
-+StringUpperLower.upperToLower  avgt   15  31.990 ± 0.059  ns/op (+1%)
-+StringUpperLower.upperToUpper  avgt   15  17.399 ± 0.812  ns/op (+141.69%)
++Benchmark                      Mode  Cnt   Score   Error  Units
++StringUpperLower.lowerToLower  avgt   15  16.976 ± 0.043  ns/op (+60.160)
++StringUpperLower.lowerToUpper  avgt   15  46.373 ± 0.086  ns/op (+1.77%)
++StringUpperLower.mixedToLower  avgt   15  32.018 ± 0.061  ns/op (+0.9%)
++StringUpperLower.mixedToUpper  avgt   15  42.019 ± 0.473  ns/op (+4.72%)
++StringUpperLower.upperToLower  avgt   15  32.052 ± 0.051  ns/op (+0.8%)
++StringUpperLower.upperToUpper  avgt   15  16.978 ± 0.190  ns/op (+47.69%)
 ```
 
 ## 2. [aliyun_ecs_c8a.xlarge](https://help.aliyun.com/document_detail/25378.html#c8a)
@@ -44,13 +44,13 @@ make test TEST="micro:java.lang.StringUpperLower.*"
 -StringUpperLower.upperToLower  avgt   15  28.625 ± 0.162  ns/op
 -StringUpperLower.upperToUpper  avgt   15  27.960 ± 0.038  ns/op
 
-+Benchmark                      Mode  Cnt   Score   Error  Units (PR)
-+StringUpperLower.lowerToLower  avgt   15  17.970 ± 0.139  ns/op (+23.33)
-+StringUpperLower.lowerToUpper  avgt   15  47.386 ± 0.356  ns/op (-2.68%)
-+StringUpperLower.mixedToLower  avgt   15  28.417 ± 0.065  ns/op (+2.95%)
-+StringUpperLower.mixedToUpper  avgt   15  38.152 ± 0.048  ns/op (+1.65%)
-+StringUpperLower.upperToLower  avgt   15  28.516 ± 0.053  ns/op (+3.82%)
-+StringUpperLower.upperToUpper  avgt   15  17.415 ± 0.015  ns/op (+60.55%)
++Benchmark                      Mode  Cnt   Score   Error  Units
++StringUpperLower.lowerToLower  avgt   15  15.273 ± 0.012  ns/op (+45.18%)
++StringUpperLower.lowerToUpper  avgt   15  46.939 ± 0.037  ns/op (-1.75%)
++StringUpperLower.mixedToLower  avgt   15  27.978 ± 0.015  ns/op (+1.86%)
++StringUpperLower.mixedToUpper  avgt   15  38.120 ± 0.047  ns/op (+1.73%)
++StringUpperLower.upperToLower  avgt   15  27.994 ± 0.053  ns/op (+2.25%)
++StringUpperLower.upperToUpper  avgt   15  17.405 ± 0.006  ns/op (+60.64%)
 ```
 
 
@@ -65,13 +65,13 @@ make test TEST="micro:java.lang.StringUpperLower.*"
 -StringUpperLower.upperToLower  avgt   15  40.495 ± 0.990  ns/op
 -StringUpperLower.upperToUpper  avgt   15  39.665 ± 0.036  ns/op
 
-+Benchmark                      Mode  Cnt   Score   Error  Units (PR)
-+StringUpperLower.lowerToLower  avgt   15  22.973 ± 0.094  ns/op (+26.38%)
-+StringUpperLower.lowerToUpper  avgt   15  84.468 ± 0.394  ns/op (+1.56%)
-+StringUpperLower.mixedToLower  avgt   15  40.289 ± 0.981  ns/op (+0.3%)
-+StringUpperLower.mixedToUpper  avgt   15  71.733 ± 0.575  ns/op (+1.63%)
-+StringUpperLower.upperToLower  avgt   15  40.499 ± 1.391  ns/op (-0.01%)
-+StringUpperLower.upperToUpper  avgt   15  17.550 ± 0.210  ns/op (+126.01%)
++Benchmark                      Mode  Cnt   Score   Error  Units
++StringUpperLower.lowerToLower  avgt   15  23.222 ± 0.035  ns/op (+25.03%)
++StringUpperLower.lowerToUpper  avgt   15  84.958 ± 0.725  ns/op (+0.98%)
++StringUpperLower.mixedToLower  avgt   15  40.931 ± 0.947  ns/op (-1.27%)
++StringUpperLower.mixedToUpper  avgt   15  71.845 ± 1.128  ns/op (+1.47%)
++StringUpperLower.upperToLower  avgt   15  40.967 ± 1.430  ns/op (-1.52%)
++StringUpperLower.upperToUpper  avgt   15  17.545 ± 0.159  ns/op (+126.07%)
 ```
 
 ## 4. MacBookPro M1 Pro
@@ -84,13 +84,13 @@ make test TEST="micro:java.lang.StringUpperLower.*"
 -StringUpperLower.upperToLower  avgt   15  55.500 ± 10.547  ns/op
 -StringUpperLower.upperToUpper  avgt   15  24.637 ±  0.146  ns/op
 
-+Benchmark                      Mode  Cnt   Score   Error  Units (PR)
-+StringUpperLower.lowerToLower  avgt   15  18.799 ± 0.186  ns/op (+19.44%)
-+StringUpperLower.lowerToUpper  avgt   15  48.393 ± 0.290  ns/op (+24.79%)
-+StringUpperLower.mixedToLower  avgt   15  36.386 ± 0.383  ns/op (+58.92%)
-+StringUpperLower.mixedToUpper  avgt   15  42.399 ± 0.324  ns/op (+35.41%)
-+StringUpperLower.upperToLower  avgt   15  36.310 ± 0.324  ns/op (+52.85%)
-+StringUpperLower.upperToUpper  avgt   15  11.066 ± 0.242  ns/op (+122.63%)
++Benchmark                      Mode  Cnt   Score   Error  Units
++StringUpperLower.lowerToLower  avgt   15  15.854 ± 0.032  ns/op (+41.62%)
++StringUpperLower.lowerToUpper  avgt   15  48.417 ± 0.305  ns/op (+24.73%)
++StringUpperLower.mixedToLower  avgt   15  36.338 ± 0.346  ns/op (+59.13%)
++StringUpperLower.mixedToUpper  avgt   15  42.371 ± 0.376  ns/op (+35.50%)
++StringUpperLower.upperToLower  avgt   15  36.342 ± 0.324  ns/op (+52.71%)
++StringUpperLower.upperToUpper  avgt   15  11.149 ± 0.018  ns/op (+120.97%)
 ```
 
 ## 5. [Orange Pi 5 Plus](http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5-plus.html)
@@ -105,11 +105,11 @@ CPU : Rockchip RK3588 (aarch64)
 -StringUpperLower.upperToLower  avgt   15   78.981 ± 1.318  ns/op
 -StringUpperLower.upperToUpper  avgt   15   61.466 ± 0.150  ns/op
 
-+Benchmark                      Mode  Cnt    Score   Error  Units (PR)
-+StringUpperLower.lowerToLower  avgt   15   47.530 ± 0.239  ns/op (+35.90%)
-+StringUpperLower.lowerToUpper  avgt   15  137.493 ± 4.776  ns/op (+6.71%)
-+StringUpperLower.mixedToLower  avgt   15   77.964 ± 1.029  ns/op (+0.85%)
-+StringUpperLower.mixedToUpper  avgt   15  120.855 ± 0.431  ns/op (+3.33%)
-+StringUpperLower.upperToLower  avgt   15   78.622 ± 1.145  ns/op (+0.45%)
-+StringUpperLower.upperToUpper  avgt   15   30.867 ± 0.233  ns/op (+99.13%)
++Benchmark                      Mode  Cnt    Score   Error  Units
++StringUpperLower.lowerToLower  avgt   15   41.060 ± 0.254  ns/op (+57.32%)
++StringUpperLower.lowerToUpper  avgt   15  136.750 ± 4.522  ns/op (+7.29%)
++StringUpperLower.mixedToLower  avgt   15   77.984 ± 0.953  ns/op (+8.27%)
++StringUpperLower.mixedToUpper  avgt   15  121.449 ± 1.466  ns/op (+2.83%)
++StringUpperLower.upperToLower  avgt   15   77.787 ± 0.722  ns/op (+1.53%)
++StringUpperLower.upperToUpper  avgt   15   30.798 ± 0.145  ns/op (+99.57%)
 ```
