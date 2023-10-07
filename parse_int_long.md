@@ -6,13 +6,13 @@ Refactoring the code related to exception handling can make the code smaller and
 
 By extracting the code that creates the exception, the CodeSize of these methods is less than the default FreqInlineSize 325.
 ```
-codeSize 350 bytes -> 269 bytes
+codeSize 350 bytes -> 260 bytes
 public static int parseUnsignedInt(CharSequence s, int beginIndex, int endIndex, int radix)
 
-codeSize 327 bytes -> 289 bytes
+codeSize 327 bytes -> 283 bytes
 public static long parseLong(CharSequence s, int beginIndex, int endIndex, int radix)
 
-codeSize 362 bytes -> 281 bytes
+codeSize 362 bytes -> 269 bytes
 public static long parseUnsignedLong(CharSequence s, int beginIndex, int endIndex, int radix)
 ```
 
