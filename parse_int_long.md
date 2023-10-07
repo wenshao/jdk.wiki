@@ -14,7 +14,7 @@ codeSize 362 bytes -> 281 bytes
 public static long parseUnsignedLong(CharSequence s, int beginIndex, int endIndex, int radix)
 ```
 
-For the scenario where the most commonly used radix is 10 and the coder is LATIN1, fast-path optimization is done, which improves the performance of parseInt(String)/parseLong(String) by about 10%.
+For the scenario where the most commonly used radix is 10 and the String coder is LATIN1, fast-path can improves the performance of parseInt(String)/parseLong(String) about 10%.
 
 Performance numbers running on MacBook M1 Pro:
 ```diff
