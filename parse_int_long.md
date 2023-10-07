@@ -1,5 +1,7 @@
 https://github.com/wenshao/jdk/tree/parse_int_long
 
+# Optimization for Integer.parseInt and Long.parseLong
+
 Refactoring the code related to exception handling can make the code smaller and easier to be inlined. The code for constructing exceptions in these methods is encapsulated into methods and can be easily maintained together.
 
 By extracting the code that creates the exception, the CodeSize of these methods is less than the default FreqInlineSize 325.
