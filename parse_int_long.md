@@ -2,8 +2,6 @@ https://github.com/wenshao/jdk/tree/parse_int_long
 
 Refactoring the code related to exception handling can make the code smaller and easier to be inlined. The code for constructing exceptions in these methods is encapsulated into methods and can be easily maintained together.
 
-According to [@merykitty](https://github.com/merykitty) 's suggestion, the methods of parseXX(String s, int radix) and parseXX(CharSequence s, int beginIndex, int endIndex, int radix) are merged.
-
 By extracting the code that creates the exception, the CodeSize of these methods is less than the default FreqInlineSize 325.
 ```
 codeSize 350 bytes -> 269 bytes
