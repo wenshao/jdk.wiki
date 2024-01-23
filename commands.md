@@ -23,3 +23,12 @@ sh make/devkit/createJMHBundle.sh
 bash configure --with-jmh=build/jmh/jars
 make test TEST="micro:java.math.BigDecimals.*"
 ```
+
+# other
+```
+-XX:+UnlockDiagnosticVMOptions -XX:+PrintInlining
+-XX:+UnlockDiagnosticVMOptions -XX:+PrintAssembly -XX:CompileCommand=compileonly,*DecimalDigits.digit -XX:-TieredCompilation -XX:TieredStopAtLevel=4
+-XX:-CompactStrings
+@Fork(value = 3, jvmArgsAppend="-XX:StartFlightRecording=filename=flight_dec.jfr")
+@Fork(value = 3, jvmArgsAppend="--add-opens java.base/java.lang=ALL-UNNAMED")
+```
