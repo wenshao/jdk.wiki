@@ -29,3 +29,16 @@
 [0.150s][info][class,init] 783 Initializing 'java/lang/invoke/StringConcatFactory$SimpleStringBuilderStrategy$2'(no method) (0x00000000380a3918) by thread "main"
 ```
 
+* aws.c5
+```java
+admin@ip-172-31-43-87:~/git/temp$ ~/git/jdk/build/linux-x86_64-server-release/jdk/bin/java -Xlog:class+init ClassInitTest | grep StringConcatFactory
+[0.190s][info][class,init] 706 Initializing 'java/lang/invoke/StringConcatFactory' (0x0000000044094408) by thread "main"
+[0.197s][info][class,init] 740 Initializing 'java/lang/invoke/StringConcatFactory$SimpleStringBuilderStrategy' (0x0000000044099320) by thread "main"
+[0.199s][info][class,init] 759 Initializing 'java/lang/invoke/StringConcatFactory$SimpleStringBuilderStrategy$$Lambda+0x000000004409d878'(no method) (0x000000004409d878) by thread "main"
+[0.204s][info][class,init] 784 Initializing 'java/lang/invoke/StringConcatFactory$SimpleStringBuilderStrategy$$Lambda+0x00000000440a3a90'(no method) (0x00000000440a3a90) by thread "main"
+admin@ip-172-31-43-87:~/git/temp$ ~/git/jdk_baseline_test/build/linux-x86_64-server-release/jdk/bin/java -Xlog:class+init ClassInitTest | grep StringConcatFactory
+[0.194s][info][class,init] 706 Initializing 'java/lang/invoke/StringConcatFactory' (0x0000000041094408) by thread "main"
+[0.201s][info][class,init] 740 Initializing 'java/lang/invoke/StringConcatFactory$SimpleStringBuilderStrategy' (0x0000000041099320) by thread "main"
+[0.204s][info][class,init] 758 Initializing 'java/lang/invoke/StringConcatFactory$SimpleStringBuilderStrategy$1'(no method) (0x000000004109d468) by thread "main"
+[0.206s][info][class,init] 783 Initializing 'java/lang/invoke/StringConcatFactory$SimpleStringBuilderStrategy$2'(no method) (0x00000000410a3898) by thread "main"
+```
