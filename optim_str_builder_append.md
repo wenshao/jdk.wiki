@@ -234,7 +234,7 @@ class AbstractStringBuilder {
 * optim_202406 optim_str_builder_append_202406
 * optim_202406_unsafe optim_str_builder_append_202406_unsafe
 
-| arch    |               | branche                                |  Bool8Latin1 | Bool8Utf16   | Null8Latin1  | Null8Utf16 |
+| arch    |               | branche             |  Bool8Latin1 | Bool8Utf16   | Null8Latin1  | Null8Utf16 |
 |---------|---------------|---------------------|--------------|--------------|--------------|--------------|
 | aarch64 | aliyun ecs.c8y| master_a6fc2f8      | 11.314 ns/op | 22.821 ns/op | 10.646 ns/op | 14.338 ns/op | 
 |         |               | optim_202406        | 24.439 ns/op | 28.523 ns/op |  8.009 ns/op | 12.573 ns/op |
@@ -248,9 +248,9 @@ class AbstractStringBuilder {
 |   x64   | Apple 2018 i9 | master_a6fc2f8      | 12.334 ns/op | 19.325 ns/op | 27.572 ns/op | 29.507 ns/op | 
 |         |               | optim_202406        | 13.423 ns/op | 23.104 ns/op | 25.690 ns/op | 28.866 ns/op |
 |         |               | optim_202406_unsafe | 12.435 ns/op | 20.088 ns/op | 26.552 ns/op | 31.676 ns/op |
-|         | aliyun ecs.c8i| master_a6fc2f8      |  7.813 ns/op | 15.260 ns/op  | ns/op | ns/op | 
-|         |               | optim_202406        | ns/op | ns/op  | ns/op | ns/op |
-|         |               | optim_202406_unsafe | ns/op | ns/op  | ns/op | ns/op |
+|         | aliyun ecs.c8i| master_a6fc2f8      |  7.813 ns/op | 15.260 ns/op | 17.399 ns/op | 20.206 ns/op | 
+|         |               | optim_202406        | 15.173 ns/op | 16.644 ns/op | 22.481 ns/op | 18.361 ns/op |
+|         |               | optim_202406_unsafe | 14.545 ns/op | 16.239 ns/op | 20.280 ns/op | 22.831 ns/op |
 |         | aliyun ecs.c8a| master_a6fc2f8      |  7.606 ns/op | 10.836 ns/op | 23.225 ns/op | 26.121 ns/op | 
 |         |               | optim_202406        | 12.599 ns/op | 17.465 ns/op | 11.088 ns/op | 13.450 ns/op |
 |         |               | optim_202406_unsafe | 12.841 ns/op | 16.897 ns/op |  5.492 ns/op |  7.699 ns/op |
