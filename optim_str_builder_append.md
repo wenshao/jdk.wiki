@@ -251,7 +251,7 @@ class AbstractStringBuilder {
 |         | aliyun ecs.c8i  | master_a6fc2f8      | ns/op | ns/op  | ns/op | ns/op | 
 |         |                 | optim_202406        | ns/op | ns/op  | ns/op | ns/op |
 |         |                 | optim_202406_unsafe | ns/op | ns/op  | ns/op | ns/op |
-|         | aliyun ecs.c8a  | master_a6fc2f8      | ns/op | ns/op  | ns/op | ns/op | 
-|         |                 | optim_202406        | ns/op | ns/op  | ns/op | ns/op |
-|         |                 | optim_202406_unsafe | ns/op | ns/op  | ns/op | ns/op |
+|         | aliyun ecs.c8a  | master_a6fc2f8      |  7.606 ns/op | 10.836 ns/op | 23.225 ns/op | 26.121 ns/op | 
+|         |                 | optim_202406        | 12.599 ns/op | 17.465 ns/op | 11.088 ns/op | 13.450 ns/op |
+|         |                 | optim_202406_unsafe | 12.841 ns/op | 16.897 ns/op |  5.492 ns/op |  7.699 ns/op |
 
