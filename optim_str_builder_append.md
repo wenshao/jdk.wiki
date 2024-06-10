@@ -224,3 +224,29 @@ class AbstractStringBuilder {
     }
 }
 ```
+
+# 3 Benchmark
+
+## 3.1 OrangePi 5 Plus
+
+| arch    |                 | branch                                 |  Bool8Latin1   | Bool8Utf16   | Null8Latin1  | Null8Utf16 |
+|---------|-----------------|----------------------------------------|----------------|--------------|--------------|--------------|
+| aarch64 | aliyun ecs.c8y  | upstream_master_a6fc2f8                | 11.314 ns/op   | 22.821 ns/op | 10.646 ns/op | 14.338 ns/op | 
+|         |                 | optim_str_builder_append_202406        | 24.439 ns/op * | 28.523 ns/op |  8.009 ns/op | 12.573 ns/op |
+|         |                 | optim_str_builder_append_202406_unsafe | 23.896 ns/op * | 11.680 ns/op |  8.680 ns/op | 11.012 ns/op |
+|         | orangepi5plus   | upstream_master_a6fc2f8                | 21.742 ns/op   | 31.152 ns/op | 21.151 ns/op | 27.675 ns/op |
+|         |                 | optim_str_builder_append_202406        | 18.089 ns/op   | 25.063 ns/op | 16.553 ns/op | 29.890 ns/op |
+|         |                 | optim_str_builder_append_202406_unsafe | 18.480 ns/op   | 23.532 ns/op | 16.274 ns/op | 24.229 ns/op |
+|         | MacBook M1 Pro  | upstream_master_a6fc2f8                |  7.420 ns/op   |  9.619 ns/op |  7.072 ns/op |  9.304 ns/op | 
+|         |                 | optim_str_builder_append_202406        |  6.435 ns/op   |  8.687 ns/op |  5.556 ns/op |  8.107 ns/op |
+|         |                 | optim_str_builder_append_202406_unsafe |  6.390 ns/op   |  7.312 ns/op |  5.440 ns/op |  6.937 ns/op |
+|   x64   | MacBook 2018 i9 | upstream_master_a6fc2f8                | 12.334 ns/op   | 19.325 ns/op | 27.572 ns/op | 29.507 ns/op | 
+|         |                 | optim_str_builder_append_202406        | 13.423 ns/op   | 23.104 ns/op | 25.690 ns/op | 28.866 ns/op |
+|         |                 | optim_str_builder_append_202406_unsafe | 12.435 ns/op   | 20.088 ns/op | 26.552 ns/op | 31.676 ns/op |
+|         | aliyun ecs.c8i  | upstream_master_a6fc2f8                | ns/op | ns/op  | ns/op | ns/op | 
+|         |                 | optim_str_builder_append_202406        | ns/op | ns/op  | ns/op | ns/op |
+|         |                 | optim_str_builder_append_202406_unsafe | ns/op | ns/op  | ns/op | ns/op |
+|         | aliyun ecs.c8a  | upstream_master_a6fc2f8                | ns/op | ns/op  | ns/op | ns/op | 
+|         |                 | optim_str_builder_append_202406        | ns/op | ns/op  | ns/op | ns/op |
+|         |                 | optim_str_builder_append_202406_unsafe | ns/op | ns/op  | ns/op | ns/op |
+
