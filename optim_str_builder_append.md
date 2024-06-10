@@ -227,14 +227,27 @@ class AbstractStringBuilder {
 
 # 3 Benchmark
 
-## 3.1 OrangePi 5 Plus
-
-### branche
+## 3.1 branche
 * master_a6fc2f8 upstream_master_a6fc2f8
 * optim_202406 optim_str_builder_append_202406
 * optim_202406_unsafe optim_str_builder_append_202406_unsafe
 
-* unit ns/op
+## 3.2 环境
+* aliyun ecs.c8y
+* orangepi5plus
+* Apple M1 Pro
+* Apple 2018 i9
+* aliyun ecs.c8i
+* aliyun ecs.c8a
+
+## 3.3 Benchmark Case
+* Bool8Latin1
+* Bool8Utf16
+* Null8Latin1
+* Null8Utf16
+
+## 3.4 数据
+* 单位 ns/op
 
 |               | branche             |  Bool8Latin1 | Bool8Utf16 | Null8Latin1| Null8Utf16|
 |---------------|---------------------|--------------|------------|------------|-----------|
