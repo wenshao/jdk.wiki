@@ -234,24 +234,26 @@ class AbstractStringBuilder {
 * optim_202406 optim_str_builder_append_202406
 * optim_202406_unsafe optim_str_builder_append_202406_unsafe
 
-|               | branche             |  Bool8Latin1 | Bool8Utf16   | Null8Latin1  | Null8Utf16 |
-|---------------|---------------------|--------------|--------------|--------------|--------------|
-| aliyun ecs.c8y| master_a6fc2f8      | 11.314 ns/op | 22.821 ns/op | 10.646 ns/op | 14.338 ns/op | 
-|               | optim_202406        | 24.439 ns/op | 28.523 ns/op |  8.009 ns/op | 12.573 ns/op |
-|               | optim_202406_unsafe | 23.896 ns/op | 11.680 ns/op |  8.680 ns/op | 11.012 ns/op |
-| orangepi5plus | master_a6fc2f8      | 21.742 ns/op | 31.152 ns/op | 21.151 ns/op | 27.675 ns/op |
-|               | optim_202406        | 18.089 ns/op | 25.063 ns/op | 16.553 ns/op | 29.890 ns/op |
-|               | optim_202406_unsafe | 18.480 ns/op | 23.532 ns/op | 16.274 ns/op | 24.229 ns/op |
-| Apple M1 Pro  | master_a6fc2f8      |  7.420 ns/op |  9.619 ns/op |  7.072 ns/op |  9.304 ns/op | 
-|               | optim_202406        |  6.435 ns/op |  8.687 ns/op |  5.556 ns/op |  8.107 ns/op |
-|               | optim_202406_unsafe |  6.390 ns/op |  7.312 ns/op |  5.440 ns/op |  6.937 ns/op |
-| Apple 2018 i9 | master_a6fc2f8      | 12.334 ns/op | 19.325 ns/op | 27.572 ns/op | 29.507 ns/op | 
-|               | optim_202406        | 13.423 ns/op | 23.104 ns/op | 25.690 ns/op | 28.866 ns/op |
-|               | optim_202406_unsafe | 12.435 ns/op | 20.088 ns/op | 26.552 ns/op | 31.676 ns/op |
-| aliyun ecs.c8i| master_a6fc2f8      |  7.813 ns/op | 15.260 ns/op | 17.399 ns/op | 20.206 ns/op | 
-|               | optim_202406        | 15.173 ns/op | 16.644 ns/op | 22.481 ns/op | 18.361 ns/op |
-|               | optim_202406_unsafe | 14.545 ns/op | 16.239 ns/op | 20.280 ns/op | 22.831 ns/op |
-| aliyun ecs.c8a| master_a6fc2f8      |  7.606 ns/op | 10.836 ns/op | 23.225 ns/op | 26.121 ns/op | 
-|               | optim_202406        | 12.599 ns/op | 17.465 ns/op | 11.088 ns/op | 13.450 ns/op |
-|               | optim_202406_unsafe | 12.841 ns/op | 16.897 ns/op |  5.492 ns/op |  7.699 ns/op |
+* unit ns/op
+
+|               | branche             |  Bool8Latin1 | Bool8Utf16 | Null8Latin1| Null8Utf16|
+|---------------|---------------------|--------------|------------|------------|-----------|
+| aliyun ecs.c8y| master_a6fc2f8      | 11.314       | 22.821     | 10.646     | 14.338    | 
+|               | optim_202406        | 24.439       | 28.523     |  8.009     | 12.573    |
+|               | optim_202406_unsafe | 23.896       | 11.680     |  8.680     | 11.012    |
+| orangepi5plus | master_a6fc2f8      | 21.742       | 31.152     | 21.151     | 27.675    |
+|               | optim_202406        | 18.089       | 25.063     | 16.553     | 29.890    |
+|               | optim_202406_unsafe | 18.480       | 23.532     | 16.274     | 24.229    |
+| Apple M1 Pro  | master_a6fc2f8      |  7.420       |  9.619     |  7.072     |  9.304    | 
+|               | optim_202406        |  6.435       |  8.687     |  5.556     |  8.107    |
+|               | optim_202406_unsafe |  6.390       |  7.312     |  5.440     |  6.937    |
+| Apple 2018 i9 | master_a6fc2f8      | 12.334       | 19.325     | 27.572     | 29.507    | 
+|               | optim_202406        | 13.423       | 23.104     | 25.690     | 28.866    |
+|               | optim_202406_unsafe | 12.435       | 20.088     | 26.552     | 31.676    |
+| aliyun ecs.c8i| master_a6fc2f8      |  7.813       | 15.260     | 17.399     | 20.206    | 
+|               | optim_202406        | 15.173       | 16.644     | 22.481     | 18.361    |
+|               | optim_202406_unsafe | 14.545       | 16.239     | 20.280     | 22.831    |
+| aliyun ecs.c8a| master_a6fc2f8      |  7.606       | 10.836     | 23.225     | 26.121    | 
+|               | optim_202406        | 12.599       | 17.465     | 11.088     | 13.450    |
+|               | optim_202406_unsafe | 12.841       | 16.897     |  5.492     |  7.699    |
 
