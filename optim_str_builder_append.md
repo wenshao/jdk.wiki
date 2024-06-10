@@ -134,6 +134,45 @@ class AbstractStringBuilder {
 ### 2.1.3 optim_str_builder_append_202406_unsafe代码实现
 ```java
 class AbstractStringBuilder {
+    static final Unsafe UNSAFE = Unsafe.getUnsafe();
+
+    static final int NULL_LATIN1;
+    static final int TRUE_LATIN1;
+    static final int FALS_LATIN1;
+
+    static final long NULL_UTF16;
+    static final long TRUE_UTF16;
+    static final long FALS_UTF16;
+
+    static {
+        byte[] bytes4 = new byte[4];
+        byte[] bytes8 = new byte[8];
+
+        bytes4[0] = 'n';
+        bytes4[1] = 'u';
+        bytes4[2] = 'l';
+        bytes4[3] = 'l';
+        NULL_LATIN1 = UNSAFE.getInt(bytes4, Unsafe.ARRAY_BYTE_BASE_OFFSET);
+        StringUTF16.inflate(bytes4, 0, bytes8, 0, 4);
+        NULL_UTF16 = UNSAFE.getLong(bytes8, Unsafe.ARRAY_BYTE_BASE_OFFSET);
+
+        bytes4[0] = 't';
+        bytes4[1] = 'r';
+        bytes4[2] = 'u';
+        bytes4[3] = 'e';
+        TRUE_LATIN1 = UNSAFE.getInt(bytes4, Unsafe.ARRAY_BYTE_BASE_OFFSET);
+        StringUTF16.inflate(bytes4, 0, bytes8, 0, 4);
+        TRUE_UTF16 = UNSAFE.getLong(bytes8, Unsafe.ARRAY_BYTE_BASE_OFFSET);
+
+        bytes4[0] = 'f';
+        bytes4[1] = 'a';
+        bytes4[2] = 'l';
+        bytes4[3] = 's';
+        FALS_LATIN1 = UNSAFE.getInt(bytes4, Unsafe.ARRAY_BYTE_BASE_OFFSET);
+        StringUTF16.inflate(bytes4, 0, bytes8, 0, 4);
+        FALS_UTF16 = UNSAFE.getLong(bytes8, Unsafe.ARRAY_BYTE_BASE_OFFSET);
+    }
+
     private AbstractStringBuilder appendNull() {
         ensureCapacityInternal(count + 4);
         int count = this.count;
