@@ -1,3 +1,4 @@
+# 1. 背景
 在 [PR 16245](https://github.com/openjdk/jdk/pull/16245) (C2 optimizes stores into primitive arrays by combining values ​​into larger stores)之后，我们可以减少Unsafe和VarHandle的使用，使得Java代码更存粹，不用需要黑魔法。
 
 从此之后，以下的三个方法setInt0/setInt1/setInt2的性能都会是一样的。
@@ -20,3 +21,162 @@
 ```
 
 因此，我给OpenJDK提交了一个“去ByteArrayLittleEndian的优化”，看这里：https://github.com/openjdk/jdk/pull/19610
+
+
+# 2. 进一步优化StringBuilder的append boolean & null
+我为此准备了三个分支：
+* upstream_master_a6fc2f8 https://github.com/wenshao/jdk/tree/upstream_master_a6fc2f8
+* optim_str_builder_append_202406 https://github.com/wenshao/jdk/tree/optim_str_builder_append_202406
+* optim_str_builder_append_202406_unsafe https://github.com/wenshao/jdk/tree/optim_str_builder_append_202406_unsafe
+
+## 2.1 代码比较
+
+### 2.1.1 upstream_master_a6fc2f8代码实现
+```java
+class AbstractStringBuilder {
+    private AbstractStringBuilder appendNull() {
+        ensureCapacityInternal(count + 4);
+        int count = this.count;
+        byte[] val = this.value;
+        if (isLatin1()) {
+            val[count++] = 'n';
+            val[count++] = 'u';
+            val[count++] = 'l';
+            val[count++] = 'l';
+        } else {
+            count = StringUTF16.putCharsAt(val, count, 'n', 'u', 'l', 'l');
+        }
+        this.count = count;
+        return this;
+    }
+
+    public AbstractStringBuilder append(boolean b) {
+        ensureCapacityInternal(count + (b ? 4 : 5));
+        int count = this.count;
+        byte[] val = this.value;
+        if (isLatin1()) {
+            if (b) {
+                val[count++] = 't';
+                val[count++] = 'r';
+                val[count++] = 'u';
+                val[count++] = 'e';
+            } else {
+                val[count++] = 'f';
+                val[count++] = 'a';
+                val[count++] = 'l';
+                val[count++] = 's';
+                val[count++] = 'e';
+            }
+        } else {
+            if (b) {
+                count = StringUTF16.putCharsAt(val, count, 't', 'r', 'u', 'e');
+            } else {
+                count = StringUTF16.putCharsAt(val, count, 'f', 'a', 'l', 's', 'e');
+            }
+        }
+        this.count = count;
+        return this;
+    }
+}
+```
+
+### 2.1.2. optim_str_builder_append_202406代码实现
+```java
+class AbstractStringBuilder {
+    private AbstractStringBuilder appendNull() {
+        int count = this.count;
+        ensureCapacityInternal(count + 4);
+        byte[] val = this.value;
+        if (isLatin1()) {
+            val[count    ] = 'n';
+            val[count + 1] = 'u';
+            val[count + 2] = 'l';
+            val[count + 3] = 'l';
+        } else {
+            StringUTF16.putCharsAt(val, count, 'n', 'u', 'l', 'l');
+        }
+        this.count = count + 4;
+        return this;
+    }
+
+    public AbstractStringBuilder append(boolean b) {
+        int count = this.count;
+        int spaceNeeded = count + (b ? 4 : 5);
+        ensureCapacityInternal(spaceNeeded);
+        byte[] val = this.value;
+        if (isLatin1()) {
+            if (b) {
+                val[count    ] = 't';
+                val[count + 1] = 'r';
+                val[count + 2] = 'u';
+                val[count + 3] = 'e';
+            } else {
+                val[count    ] = 'f';
+                val[count + 1] = 'a';
+                val[count + 2] = 'l';
+                val[count + 3] = 's';
+                val[count + 4] = 'e';
+            }
+        } else {
+            if (b) {
+                StringUTF16.putCharsAt(val, count, 't', 'r', 'u', 'e');
+            } else {
+                StringUTF16.putCharsAt(val, count, 'f', 'a', 'l', 's');
+                StringUTF16.putChar(val, count + 4, 'e');
+            }
+        }
+        this.count = spaceNeeded;
+        return this;
+    }
+}
+```
+
+### 2.1.3 optim_str_builder_append_202406_unsafe代码实现
+```java
+class AbstractStringBuilder {
+    private AbstractStringBuilder appendNull() {
+        ensureCapacityInternal(count + 4);
+        int count = this.count;
+        byte[] val = this.value;
+        if (isLatin1()) {
+            UNSAFE.putInt(
+                    val,
+                    Unsafe.ARRAY_BYTE_BASE_OFFSET + count,
+                    NULL_LATIN1);
+        } else {
+            UNSAFE.putLong(
+                    val,
+                    Unsafe.ARRAY_BYTE_BASE_OFFSET + (count << 1),
+                    NULL_UTF16);
+        }
+        this.count = count + 4;
+        return this;
+    }
+
+    public AbstractStringBuilder append(boolean b) {
+        int count = this.count;
+        int spaceNeeded = count + (b ? 4 : 5);
+        ensureCapacityInternal(spaceNeeded);
+        byte[] val = this.value;
+        if (isLatin1()) {
+            UNSAFE.putInt(
+                    val,
+                    Unsafe.ARRAY_BYTE_BASE_OFFSET + count,
+                    b ? TRUE_LATIN1 : FALS_LATIN1);
+            if (!b) {
+                val[count + 4] = 'e';
+            }
+        } else {
+            UNSAFE.putLong(
+                    val,
+                    Unsafe.ARRAY_BYTE_BASE_OFFSET + (count << 1),
+                    b ? TRUE_UTF16 : FALS_UTF16);
+            if (!b) {
+                StringUTF16.putChar(val, count + 4, 'e');
+            }
+        }
+        this.count = spaceNeeded;
+        return this;
+    }
+}
+```
