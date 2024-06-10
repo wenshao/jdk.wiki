@@ -1,4 +1,4 @@
-# 1. 背景
+# 1 背景
 在 [PR 16245](https://github.com/openjdk/jdk/pull/16245) (C2 optimizes stores into primitive arrays by combining values ​​into larger stores)之后，我们可以减少Unsafe和VarHandle的使用，使得Java代码更存粹，不用需要黑魔法。
 
 从此之后，以下的三个方法setInt0/setInt1/setInt2的性能都会是一样的。
@@ -23,7 +23,7 @@
 因此，我给OpenJDK提交了一个“去ByteArrayLittleEndian的优化”，看这里：https://github.com/openjdk/jdk/pull/19610
 
 
-# 2. 进一步优化StringBuilder的append boolean & null
+# 2 进一步优化StringBuilder的append boolean & null
 我为此准备了三个分支：
 * upstream_master_a6fc2f8 https://github.com/wenshao/jdk/tree/upstream_master_a6fc2f8
 * optim_str_builder_append_202406 https://github.com/wenshao/jdk/tree/optim_str_builder_append_202406
@@ -32,6 +32,8 @@
 ## 2.1 代码比较
 
 ### 2.1.1 upstream_master_a6fc2f8代码实现
+这个是基于 commit-id a6fc2f839a5e494b940ee473cbd942ec5f884324 创建的分支，在此之上补充了三个分支一样的testcase。
+
 ```java
 class AbstractStringBuilder {
     private AbstractStringBuilder appendNull() {
@@ -80,7 +82,9 @@ class AbstractStringBuilder {
 }
 ```
 
-### 2.1.2. optim_str_builder_append_202406代码实现
+### 2.1.2 optim_str_builder_append_202406代码实现
+这个是基于[PR 16245](https://github.com/openjdk/jdk/pull/16245) 的改进实现
+
 ```java
 class AbstractStringBuilder {
     private AbstractStringBuilder appendNull() {
@@ -132,6 +136,7 @@ class AbstractStringBuilder {
 ```
 
 ### 2.1.3 optim_str_builder_append_202406_unsafe代码实现
+这个是使用unsafe进行优化实现的代码
 ```java
 class AbstractStringBuilder {
     static final Unsafe UNSAFE = Unsafe.getUnsafe();
