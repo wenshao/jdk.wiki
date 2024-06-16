@@ -1,4 +1,4 @@
-## Orange Pi 5 Plus
+## 1. Orange Pi 5 Plus
 ```
 Benchmark                   Mode  Cnt      Score     Error  Units
 MergeStoreBench.getIntB     avgt   15  14383.898 ±  72.806  ns/op
@@ -104,7 +104,7 @@ MergeStoreBench.setLongRU   avgt   15   2608.440 ?  2.835  ns/op
 MergeStoreBench.setLongU    avgt   15   2595.244 ?  2.660  ns/op
 ```
 
-## MacBook 2018 i9
+## 2. MacBook 2018 i9
 ```
 Benchmark                   Mode  Cnt      Score      Error  Units
 MergeStoreBench.getIntB     avgt   15  13964.813 ? 1392.081  ns/op
@@ -157,7 +157,113 @@ MergeStoreBench.setLongRU   avgt   15   1269.357 ?   16.173  ns/op
 MergeStoreBench.setLongU    avgt   15   1256.837 ?    6.314  ns/op
 ```
 
-## Aliyun ECS c8y
+## 3. Aliyun ecs.c8a
+```
+Benchmark                   Mode  Cnt      Score    Error  Units
+MergeStoreBench.getIntB     avgt   15  11972.738 ± 65.174  ns/op
+MergeStoreBench.getIntBU    avgt   15   9048.030 ±  4.105  ns/op
+MergeStoreBench.getIntBV    avgt   15    305.096 ±  0.519  ns/op
+MergeStoreBench.getIntL     avgt   15  10510.529 ±  5.477  ns/op
+MergeStoreBench.getIntLU    avgt   15   8848.845 ±  5.947  ns/op
+MergeStoreBench.getIntLV    avgt   15   2226.249 ±  0.553  ns/op
+MergeStoreBench.getIntRB    avgt   15  12329.703 ± 12.787  ns/op
+MergeStoreBench.getIntRBU   avgt   15  11154.819 ±  6.807  ns/op
+MergeStoreBench.getIntRL    avgt   15  11202.706 ±  7.319  ns/op
+MergeStoreBench.getIntRLU   avgt   15   9343.018 ± 16.514  ns/op
+MergeStoreBench.getIntRU    avgt   15   2505.989 ±  1.713  ns/op
+MergeStoreBench.getIntU     avgt   15   2493.791 ±  1.837  ns/op
+MergeStoreBench.getLongB    avgt   15  26867.627 ± 61.503  ns/op
+MergeStoreBench.getLongBU   avgt   15  13979.520 ± 17.563  ns/op
+MergeStoreBench.getLongBV   avgt   15    600.390 ±  0.144  ns/op
+MergeStoreBench.getLongL    avgt   15  26846.331 ± 29.173  ns/op
+MergeStoreBench.getLongLU   avgt   15  14255.097 ± 44.617  ns/op
+MergeStoreBench.getLongLV   avgt   15   2226.953 ±  0.576  ns/op
+MergeStoreBench.getLongRB   avgt   15  26830.302 ± 13.593  ns/op
+MergeStoreBench.getLongRBU  avgt   15  13973.769 ±  9.329  ns/op
+MergeStoreBench.getLongRL   avgt   15  26844.356 ± 19.221  ns/op
+MergeStoreBench.getLongRLU  avgt   15  14233.767 ± 21.055  ns/op
+MergeStoreBench.getLongRU   avgt   15   3060.685 ±  1.008  ns/op
+MergeStoreBench.getLongU    avgt   15   3048.927 ±  0.645  ns/op
+MergeStoreBench.putChars4   avgt   15  13411.380 ±  5.651  ns/op
+MergeStoreBench.putChars4U  avgt   15   3383.489 ±  2.291  ns/op
+MergeStoreBench.setIntB     avgt   15   8036.999 ±  7.243  ns/op
+MergeStoreBench.setIntBU    avgt   15  10343.434 ± 26.753  ns/op
+MergeStoreBench.setIntBV    avgt   15    591.299 ±  0.555  ns/op
+MergeStoreBench.setIntL     avgt   15   2582.163 ±  2.502  ns/op
+MergeStoreBench.setIntLU    avgt   15   6162.954 ±  8.229  ns/op
+MergeStoreBench.setIntLV    avgt   15    596.872 ±  0.563  ns/op
+MergeStoreBench.setIntRL    avgt   15   6152.890 ±  6.731  ns/op
+MergeStoreBench.setIntRLU   avgt   15   8488.477 ± 77.179  ns/op
+MergeStoreBench.setIntRU    avgt   15    615.509 ±  3.788  ns/op
+MergeStoreBench.setIntU     avgt   15    605.596 ±  0.139  ns/op
+MergeStoreBench.setLongB    avgt   15  17168.729 ±  6.920  ns/op
+MergeStoreBench.setLongBU   avgt   15  21280.114 ± 34.553  ns/op
+MergeStoreBench.setLongBV   avgt   15   1183.112 ±  1.469  ns/op
+MergeStoreBench.setLongL    avgt   15   3344.013 ±  5.997  ns/op
+MergeStoreBench.setLongLU   avgt   15   6154.420 ± 21.688  ns/op
+MergeStoreBench.setLongLV   avgt   15   1192.946 ±  0.430  ns/op
+MergeStoreBench.setLongRB   avgt   15  17934.756 ± 28.680  ns/op
+MergeStoreBench.setLongRBU  avgt   15  21224.070 ± 55.404  ns/op
+MergeStoreBench.setLongRL   avgt   15   4035.344 ±  8.536  ns/op
+MergeStoreBench.setLongRLU  avgt   15   4872.714 ±  5.046  ns/op
+MergeStoreBench.setLongRU   avgt   15   1166.367 ±  1.748  ns/op
+MergeStoreBench.setLongU    avgt   15   1193.440 ±  1.173  ns/op
+```
+
+## 4. Aliyun ecs.c8i
+```
+Benchmark                   Mode  Cnt      Score    Error  Units
+MergeStoreBench.getIntB     avgt   15  10515.904 ± 20.233  ns/op
+MergeStoreBench.getIntBU    avgt   15   9270.476 ± 22.225  ns/op
+MergeStoreBench.getIntBV    avgt   15    255.243 ±  0.847  ns/op
+MergeStoreBench.getIntL     avgt   15   9701.258 ± 52.477  ns/op
+MergeStoreBench.getIntLU    avgt   15   8989.861 ± 13.879  ns/op
+MergeStoreBench.getIntLV    avgt   15   2571.316 ±  1.662  ns/op
+MergeStoreBench.getIntRB    avgt   15  11278.950 ±  4.301  ns/op
+MergeStoreBench.getIntRBU   avgt   15  10324.001 ±  6.726  ns/op
+MergeStoreBench.getIntRL    avgt   15  10570.418 ± 14.920  ns/op
+MergeStoreBench.getIntRLU   avgt   15   9441.778 ± 19.708  ns/op
+MergeStoreBench.getIntRU    avgt   15   2329.744 ±  2.037  ns/op
+MergeStoreBench.getIntU     avgt   15   2317.706 ±  4.187  ns/op
+MergeStoreBench.getLongB    avgt   15  21703.926 ± 58.323  ns/op
+MergeStoreBench.getLongBU   avgt   15  14705.824 ±  5.465  ns/op
+MergeStoreBench.getLongBV   avgt   15    654.563 ±  3.121  ns/op
+MergeStoreBench.getLongL    avgt   15  21603.588 ± 39.452  ns/op
+MergeStoreBench.getLongLU   avgt   15  14359.106 ± 18.674  ns/op
+MergeStoreBench.getLongLV   avgt   15   2578.298 ±  1.987  ns/op
+MergeStoreBench.getLongRB   avgt   15  21698.120 ± 28.885  ns/op
+MergeStoreBench.getLongRBU  avgt   15  14721.883 ± 66.588  ns/op
+MergeStoreBench.getLongRL   avgt   15  21594.470 ± 26.197  ns/op
+MergeStoreBench.getLongRLU  avgt   15  14352.719 ± 11.717  ns/op
+MergeStoreBench.getLongRU   avgt   15   2988.145 ±  2.787  ns/op
+MergeStoreBench.getLongU    avgt   15   2943.251 ±  1.588  ns/op
+MergeStoreBench.putChars4   avgt   15  10446.648 ±  7.355  ns/op
+MergeStoreBench.putChars4U  avgt   15   5260.060 ±  9.139  ns/op
+MergeStoreBench.setIntB     avgt   15   6903.720 ± 16.518  ns/op
+MergeStoreBench.setIntBU    avgt   15  10172.703 ± 23.888  ns/op
+MergeStoreBench.setIntBV    avgt   15    898.411 ±  9.088  ns/op
+MergeStoreBench.setIntL     avgt   15   2855.847 ±  2.131  ns/op
+MergeStoreBench.setIntLU    avgt   15   5301.648 ± 33.690  ns/op
+MergeStoreBench.setIntLV    avgt   15    953.354 ±  8.332  ns/op
+MergeStoreBench.setIntRL    avgt   15   6020.856 ± 45.425  ns/op
+MergeStoreBench.setIntRLU   avgt   15   7199.598 ± 60.923  ns/op
+MergeStoreBench.setIntRU    avgt   15    966.113 ± 11.797  ns/op
+MergeStoreBench.setIntU     avgt   15    998.013 ±  1.943  ns/op
+MergeStoreBench.setLongB    avgt   15  15858.690 ± 13.923  ns/op
+MergeStoreBench.setLongBU   avgt   15  22912.086 ± 16.225  ns/op
+MergeStoreBench.setLongBV   avgt   15   1819.635 ±  4.124  ns/op
+MergeStoreBench.setLongL    avgt   15   4317.974 ± 35.592  ns/op
+MergeStoreBench.setLongLU   avgt   15   5413.667 ±  3.516  ns/op
+MergeStoreBench.setLongLV   avgt   15   1882.519 ±  9.732  ns/op
+MergeStoreBench.setLongRB   avgt   15  16991.125 ± 32.444  ns/op
+MergeStoreBench.setLongRBU  avgt   15  24945.221 ± 23.111  ns/op
+MergeStoreBench.setLongRL   avgt   15   4494.942 ±  7.915  ns/op
+MergeStoreBench.setLongRLU  avgt   15   4893.650 ± 20.299  ns/op
+MergeStoreBench.setLongRU   avgt   15   1842.455 ±  6.693  ns/op
+MergeStoreBench.setLongU    avgt   15   1937.752 ±  7.115  ns/op
+```
+
+## 5. Aliyun ecs.c8y
 ```
 Benchmark                   Mode  Cnt      Score    Error  Units
 MergeStoreBench.getIntB     avgt   15   7694.989 ±  2.817  ns/op
