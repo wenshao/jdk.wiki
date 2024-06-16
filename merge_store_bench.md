@@ -51,7 +51,7 @@ MergeStoreBench.setLongRU   avgt   15   6349.115 ±  24.276  ns/op
 MergeStoreBench.setLongU    avgt   15   5220.214 ±  34.922  ns/op
 ```
 
-## MacBook M1 Pro
+## 2. MacBook M1 Pro
 ```
 Benchmark                   Mode  Cnt      Score    Error  Units
 MergeStoreBench.getIntB     avgt   15   6271.467 ?  9.422  ns/op
@@ -104,7 +104,7 @@ MergeStoreBench.setLongRU   avgt   15   2608.440 ?  2.835  ns/op
 MergeStoreBench.setLongU    avgt   15   2595.244 ?  2.660  ns/op
 ```
 
-## 2. MacBook 2018 i9
+## 3. MacBook 2018 i9
 ```
 Benchmark                   Mode  Cnt      Score      Error  Units
 MergeStoreBench.getIntB     avgt   15  13964.813 ? 1392.081  ns/op
@@ -157,7 +157,7 @@ MergeStoreBench.setLongRU   avgt   15   1269.357 ?   16.173  ns/op
 MergeStoreBench.setLongU    avgt   15   1256.837 ?    6.314  ns/op
 ```
 
-## 3. Aliyun ecs.c8a
+## 4. Aliyun ecs.c8a
 ```
 Benchmark                   Mode  Cnt      Score    Error  Units
 MergeStoreBench.getIntB     avgt   15  11972.738 ± 65.174  ns/op
@@ -210,7 +210,7 @@ MergeStoreBench.setLongRU   avgt   15   1166.367 ±  1.748  ns/op
 MergeStoreBench.setLongU    avgt   15   1193.440 ±  1.173  ns/op
 ```
 
-## 4. Aliyun ecs.c8i
+## 5. Aliyun ecs.c8i
 ```
 Benchmark                   Mode  Cnt      Score    Error  Units
 MergeStoreBench.getIntB     avgt   15  10515.904 ± 20.233  ns/op
@@ -263,7 +263,7 @@ MergeStoreBench.setLongRU   avgt   15   1842.455 ±  6.693  ns/op
 MergeStoreBench.setLongU    avgt   15   1937.752 ±  7.115  ns/op
 ```
 
-## 5. Aliyun ecs.c8y
+## 6. Aliyun ecs.c8y
 ```
 Benchmark                   Mode  Cnt      Score    Error  Units
 MergeStoreBench.getIntB     avgt   15   7694.989 ±  2.817  ns/op
