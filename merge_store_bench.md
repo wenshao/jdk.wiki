@@ -1,6 +1,5 @@
 从测试看来，如下方法MergeStore没有生效
 ```
-```
 getIntB    
 getIntBU   
 getIntL    
