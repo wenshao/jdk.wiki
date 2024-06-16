@@ -103,3 +103,56 @@ MergeStoreBench.setLongRLU  avgt   15   3260.468 ?  7.911  ns/op
 MergeStoreBench.setLongRU   avgt   15   2608.440 ?  2.835  ns/op
 MergeStoreBench.setLongU    avgt   15   2595.244 ?  2.660  ns/op
 ```
+
+## MacBook 2018 i9
+```
+Benchmark                   Mode  Cnt      Score      Error  Units
+MergeStoreBench.getIntB     avgt   15  13964.813 ? 1392.081  ns/op
+MergeStoreBench.getIntBU    avgt   15   7611.229 ?   27.226  ns/op
+MergeStoreBench.getIntBV    avgt   15    301.420 ?    3.928  ns/op
+MergeStoreBench.getIntL     avgt   15  11766.882 ?   47.652  ns/op
+MergeStoreBench.getIntLU    avgt   15   7620.872 ?   24.027  ns/op
+MergeStoreBench.getIntLV    avgt   15   1956.016 ?    8.473  ns/op
+MergeStoreBench.getIntRB    avgt   15  12915.373 ?   46.332  ns/op
+MergeStoreBench.getIntRBU   avgt   15   8179.638 ?   27.779  ns/op
+MergeStoreBench.getIntRL    avgt   15  12029.777 ?   77.529  ns/op
+MergeStoreBench.getIntRLU   avgt   15   8107.722 ?   34.164  ns/op
+MergeStoreBench.getIntRU    avgt   15   2422.828 ?   12.459  ns/op
+MergeStoreBench.getIntU     avgt   15   2201.243 ?    6.293  ns/op
+MergeStoreBench.getLongB    avgt   15  23552.148 ?  475.073  ns/op
+MergeStoreBench.getLongBU   avgt   15  14448.518 ?   64.895  ns/op
+MergeStoreBench.getLongBV   avgt   15    806.366 ?   12.921  ns/op
+MergeStoreBench.getLongL    avgt   15  21943.270 ?   71.978  ns/op
+MergeStoreBench.getLongLU   avgt   15  14549.972 ?  289.987  ns/op
+MergeStoreBench.getLongLV   avgt   15   1975.360 ?   25.940  ns/op
+MergeStoreBench.getLongRB   avgt   15  23467.056 ?  336.628  ns/op
+MergeStoreBench.getLongRBU  avgt   15  14551.847 ?  102.043  ns/op
+MergeStoreBench.getLongRL   avgt   15  22074.226 ?  323.844  ns/op
+MergeStoreBench.getLongRLU  avgt   15  14339.441 ?   31.684  ns/op
+MergeStoreBench.getLongRU   avgt   15   3274.509 ?   26.956  ns/op
+MergeStoreBench.getLongU    avgt   15   3091.486 ?   12.918  ns/op
+MergeStoreBench.putChars4   avgt   15   6169.864 ?   81.080  ns/op
+MergeStoreBench.putChars4U  avgt   15   8094.635 ?  528.535  ns/op
+MergeStoreBench.setIntB     avgt   15  10230.032 ?   90.202  ns/op
+MergeStoreBench.setIntBU    avgt   15  12033.428 ?   70.395  ns/op
+MergeStoreBench.setIntBV    avgt   15    637.844 ?    6.579  ns/op
+MergeStoreBench.setIntL     avgt   15   2393.399 ?   12.070  ns/op
+MergeStoreBench.setIntLU    avgt   15   5360.961 ?   47.395  ns/op
+MergeStoreBench.setIntLV    avgt   15    778.859 ?    1.765  ns/op
+MergeStoreBench.setIntRL    avgt   15   5584.356 ?   31.619  ns/op
+MergeStoreBench.setIntRLU   avgt   15   8168.417 ?   22.218  ns/op
+MergeStoreBench.setIntRU    avgt   15   1066.303 ?    3.139  ns/op
+MergeStoreBench.setIntU     avgt   15    841.959 ?   15.584  ns/op
+MergeStoreBench.setLongB    avgt   15  19164.380 ?  278.633  ns/op
+MergeStoreBench.setLongBU   avgt   15  28433.544 ?  379.043  ns/op
+MergeStoreBench.setLongBV   avgt   15   1262.624 ?   11.067  ns/op
+MergeStoreBench.setLongL    avgt   15   4005.349 ?   33.478  ns/op
+MergeStoreBench.setLongLU   avgt   15   5893.756 ?   79.803  ns/op
+MergeStoreBench.setLongLV   avgt   15   1257.333 ?    9.603  ns/op
+MergeStoreBench.setLongRB   avgt   15  20065.835 ?   89.834  ns/op
+MergeStoreBench.setLongRBU  avgt   15  29125.296 ?  159.309  ns/op
+MergeStoreBench.setLongRL   avgt   15   4613.759 ?   50.838  ns/op
+MergeStoreBench.setLongRLU  avgt   15   5005.328 ?   34.325  ns/op
+MergeStoreBench.setLongRU   avgt   15   1269.357 ?   16.173  ns/op
+MergeStoreBench.setLongU    avgt   15   1256.837 ?    6.314  ns/op
+```
