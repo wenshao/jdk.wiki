@@ -1,3 +1,33 @@
+从测试看来，如下方法MergeStore没有生效
+```
+```
+getIntB    
+getIntBU   
+getIntL    
+getIntLU   
+getIntRB   
+getIntRBU  
+getIntRL   
+getIntRLU  
+getLongB   
+getLongBU  
+getLongL   
+getLongLU  
+getLongRB  
+getLongRBU 
+getLongRL  
+getLongRLU 
+putChars4UC
+setIntB    
+setIntBU   
+setLongB   
+setLongBU  
+setLongRB  
+setLongRBU 
+```
+
+还有就是，setLongL的优化效果不如setIntL效果好。
+
 ## 1. Orange Pi 5 Plus (aarch64)
 * Rockchip RK3588S (8nm LP process)
 * http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5-Pro.html
