@@ -1,3 +1,55 @@
+## Orange Pi 5 Plus
+```
+Benchmark                   Mode  Cnt      Score     Error  Units
+MergeStoreBench.getIntB     avgt   15  14383.898 ±  72.806  ns/op
+MergeStoreBench.getIntBU    avgt   15  12594.400 ±  76.668  ns/op
+MergeStoreBench.getIntBV    avgt   15   1853.536 ±   2.939  ns/op
+MergeStoreBench.getIntL     avgt   15  13048.501 ±  84.816  ns/op
+MergeStoreBench.getIntLU    avgt   15  11374.670 ±  52.145  ns/op
+MergeStoreBench.getIntLV    avgt   15   3787.574 ±  15.780  ns/op
+MergeStoreBench.getIntRB    avgt   15  15627.660 ± 107.623  ns/op
+MergeStoreBench.getIntRBU   avgt   15  13940.267 ±  20.456  ns/op
+MergeStoreBench.getIntRL    avgt   15  14242.406 ±  30.341  ns/op
+MergeStoreBench.getIntRLU   avgt   15  12594.397 ±  25.149  ns/op
+MergeStoreBench.getIntRU    avgt   15   4375.852 ±  13.132  ns/op
+MergeStoreBench.getIntU     avgt   15   3707.722 ±   8.782  ns/op
+MergeStoreBench.getLongB    avgt   15  26538.402 ±  44.270  ns/op
+MergeStoreBench.getLongBU   avgt   15  22072.843 ± 109.084  ns/op
+MergeStoreBench.getLongBV   avgt   15   4181.040 ±  22.433  ns/op
+MergeStoreBench.getLongL    avgt   15  25359.235 ± 134.199  ns/op
+MergeStoreBench.getLongLU   avgt   15  21198.941 ±  43.261  ns/op
+MergeStoreBench.getLongLV   avgt   15   3783.808 ±   7.005  ns/op
+MergeStoreBench.getLongRB   avgt   15  26562.042 ±  53.312  ns/op
+MergeStoreBench.getLongRBU  avgt   15  22035.243 ±  74.451  ns/op
+MergeStoreBench.getLongRL   avgt   15  25274.885 ±  47.615  ns/op
+MergeStoreBench.getLongRLU  avgt   15  21239.017 ± 174.758  ns/op
+MergeStoreBench.getLongRU   avgt   15   4412.265 ±  15.456  ns/op
+MergeStoreBench.getLongU    avgt   15   3732.186 ±  11.674  ns/op
+MergeStoreBench.putChars4   avgt   15  18707.470 ± 283.968  ns/op
+MergeStoreBench.putChars4U  avgt   15  11898.358 ±  85.893  ns/op
+MergeStoreBench.setIntB     avgt   15  11677.847 ±  67.489  ns/op
+MergeStoreBench.setIntBU    avgt   15  13626.969 ±  90.745  ns/op
+MergeStoreBench.setIntBV    avgt   15   1856.927 ±   3.234  ns/op
+MergeStoreBench.setIntL     avgt   15   5272.345 ±  12.261  ns/op
+MergeStoreBench.setIntLU    avgt   15   4664.206 ±  29.242  ns/op
+MergeStoreBench.setIntLV    avgt   15   7370.345 ±  52.191  ns/op
+MergeStoreBench.setIntRL    avgt   15   7810.072 ±  31.719  ns/op
+MergeStoreBench.setIntRLU   avgt   15   8111.996 ±  38.712  ns/op
+MergeStoreBench.setIntRU    avgt   15   7390.115 ±  49.510  ns/op
+MergeStoreBench.setIntU     avgt   15   7375.043 ±  38.263  ns/op
+MergeStoreBench.setLongB    avgt   15  29760.688 ±  74.782  ns/op
+MergeStoreBench.setLongBU   avgt   15  28528.102 ± 143.549  ns/op
+MergeStoreBench.setLongBV   avgt   15   5753.029 ±  42.653  ns/op
+MergeStoreBench.setLongL    avgt   15  10603.663 ±  36.403  ns/op
+MergeStoreBench.setLongLU   avgt   15   8375.310 ±  58.722  ns/op
+MergeStoreBench.setLongLV   avgt   15   4653.438 ±  11.965  ns/op
+MergeStoreBench.setLongRB   avgt   15  33583.445 ± 311.428  ns/op
+MergeStoreBench.setLongRBU  avgt   15  30433.727 ±  73.283  ns/op
+MergeStoreBench.setLongRL   avgt   15  13909.895 ±  65.081  ns/op
+MergeStoreBench.setLongRLU  avgt   15   9328.100 ±  46.414  ns/op
+MergeStoreBench.setLongRU   avgt   15   6349.115 ±  24.276  ns/op
+MergeStoreBench.setLongU    avgt   15   5220.214 ±  34.922  ns/op
+```
 
 ## MacBook M1 Pro
 ```
