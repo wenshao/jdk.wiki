@@ -32,3 +32,8 @@ make test TEST="micro:java.math.BigDecimals.*"
 @Fork(value = 3, jvmArgsAppend="-XX:StartFlightRecording=filename=flight_dec.jfr")
 @Fork(value = 3, jvmArgsAppend="--add-opens java.base/java.lang=ALL-UNNAMED")
 ```
+
+# MergeStore
+```
+-XX:CompileCommand=TraceMergeStores,String::encodeUTF8_UTF16,SUCCESS,ADJACENCY,ALIASING,BASIC
+```
