@@ -35,5 +35,5 @@ make test TEST="micro:java.math.BigDecimals.*"
 
 # MergeStore
 ```
--XX:CompileCommand=TraceMergeStores,String::encodeUTF8_UTF16,SUCCESS,ADJACENCY,ALIASING,BASIC
+-XX:CompileCommand=TraceMergeStores,*String::encodeUTF8*,SUCCESS,ADJACENCY,ALIASING,BASIC
 ```
