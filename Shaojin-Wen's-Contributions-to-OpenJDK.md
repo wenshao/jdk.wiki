@@ -6,6 +6,8 @@
 # 2. 被合入的Pull Request列表
 目前已经合入的Pull Request 70+，主要贡献在Java核心库，包括Integer/Long/String/StringBuilder等，主要的贡献方式性能优化。
 
+* 详细列表 https://github.com/openjdk/jdk/pulls?q=is%3Apr+author%3Awenshao+is%3Aclosed+label%3Aintegrated
+
 ## 2.1 java.lang.String/StringBuilder/Integer/Long
 * 8311220: Optimization for StringLatin UpperLower https://github.com/openjdk/jdk/pull/14751
 * 8333893: Optimization for StringBuilder append boolean & null https://github.com/openjdk/jdk/pull/19626
@@ -90,6 +92,3 @@
 * 8343984: Fix Unsafe address overflow https://github.com/openjdk/jdk/pull/22027
 * 8344168: Change Unsafe base offset from int to long https://github.com/openjdk/jdk/pull/22095
 * 8348898: Remove unused OctalDigits to clean up code https://github.com/openjdk/jdk/pull/23338
-
-## 详细列表
-https://github.com/openjdk/jdk/pulls?q=is%3Apr+author%3Awenshao+is%3Aclosed+label%3Aintegrated
