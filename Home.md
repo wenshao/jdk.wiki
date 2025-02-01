@@ -44,7 +44,7 @@
 |2| [20903](https://github.com/openjdk/jdk/pull/20903) | 8340232: Optimize DataInputStream::readUTF |
 
 ## 2.3 java.util.Formatter 
-|  | PR Number | Title |
+|  | PR | Title |
 |-|-|-|
 |1| [15776](https://github.com/openjdk/jdk/pull/15776) | 8316704: Regex-free parsing of Formatter and FormatProcessor specifiers |
 |2| [16033](https://github.com/openjdk/jdk/pull/16033) | 8317742: ISO Standard Date Format implementation consistency on DateTimeFormatter and String.format  |
