@@ -4,7 +4,7 @@
 * 开源项目参与角色 [OpenJDK Committer](https://openjdk.org/census#swen), [开源项目DRUID作者](https://github.com/alibaba/druid), [开源项目FASTJSON作者](https://github.com/alibaba/fastjson2) [开源项目FASTJSON2作者](https://github.com/alibaba/fastjson2)
 
 # 2. 被合入的Pull Request列表
-目前已经合入的Pull Request 70+，主要贡献在Java核心库，包括Integer/Long/String/StringBuilder等，主要的贡献方式性能优化。
+已经合入Pull Request 72个，主要贡献在Java核心库的性能优化，包括Integer/Long/String/StringBuilder等。
 
 * 详细列表 https://github.com/openjdk/jdk/pulls?q=is%3Apr+author%3Awenshao+is%3Aclosed+label%3Aintegrated
 
