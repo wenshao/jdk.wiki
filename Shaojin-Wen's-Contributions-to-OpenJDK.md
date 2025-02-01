@@ -9,19 +9,21 @@
 * 详细列表 https://github.com/openjdk/jdk/pulls?q=is%3Apr+author%3Awenshao+is%3Aclosed+label%3Aintegrated
 
 ## 2.1 java.lang.String/StringBuilder/Integer/Long
-1. 8311220: Optimization for StringLatin UpperLower https://github.com/openjdk/jdk/pull/14751
-2. 8333893: Optimization for StringBuilder append boolean & null https://github.com/openjdk/jdk/pull/19626
-3. 8334328: Reduce object allocation for FloatToDecimal and DoubleToDecimal https://github.com/openjdk/jdk/pull/19730
-4. 8337167: StringSize deduplication https://github.com/openjdk/jdk/pull/20322
-5. 8336831: Optimize StringConcatHelper.simpleConcat https://github.com/openjdk/jdk/pull/20253
-6. 8338930: StringConcatFactory hardCoded string concatenation strategy https://github.com/openjdk/jdk/pull/20675
-7. 8338936: StringConcatFactory optimize the construction of MethodType and MethodTypeDesc https://github.com/openjdk/jdk/pull/20704
-8. 8339635: StringConcatFactory optimization for CompactStrings off https://github.com/openjdk/jdk/pull/20722
-9. 8336856: Efficient hidden class-based string concatenation strategy https://github.com/openjdk/jdk/pull/20273
-10. 8342650: Move getChars to DecimalDigits https://github.com/openjdk/jdk/pull/21593
-11. 8343925: [BACKOUT] JDK-8342650 Move getChars to DecimalDigits https://github.com/openjdk/jdk/pull/22012
-12. 8343962: [REDO] Move getChars to DecimalDigits https://github.com/openjdk/jdk/pull/22023
-13. 8348870: Eliminate array bound checks in DecimalDigits https://github.com/openjdk/jdk/pull/23335
+1. Optimization for Integer.toString https://github.com/openjdk/jdk/pull/14699
+2. 8311220: Optimization for StringLatin UpperLower https://github.com/openjdk/jdk/pull/14751
+3. 8315970: Big-endian issues after JDK-8310929 https://github.com/openjdk/jdk/pull/15652
+4. 8333893: Optimization for StringBuilder append boolean & null https://github.com/openjdk/jdk/pull/19626
+5. 8334328: Reduce object allocation for FloatToDecimal and DoubleToDecimal https://github.com/openjdk/jdk/pull/19730
+6. 8337167: StringSize deduplication https://github.com/openjdk/jdk/pull/20322
+7. 8336831: Optimize StringConcatHelper.simpleConcat https://github.com/openjdk/jdk/pull/20253
+8. 8338930: StringConcatFactory hardCoded string concatenation strategy https://github.com/openjdk/jdk/pull/20675
+9. 8338936: StringConcatFactory optimize the construction of MethodType and MethodTypeDesc https://github.com/openjdk/jdk/pull/20704
+10. 8339635: StringConcatFactory optimization for CompactStrings off https://github.com/openjdk/jdk/pull/20722
+11. 8336856: Efficient hidden class-based string concatenation strategy https://github.com/openjdk/jdk/pull/20273
+12. 8342650: Move getChars to DecimalDigits https://github.com/openjdk/jdk/pull/21593
+13. 8343925: [BACKOUT] JDK-8342650 Move getChars to DecimalDigits https://github.com/openjdk/jdk/pull/22012
+14. 8343962: [REDO] Move getChars to DecimalDigits https://github.com/openjdk/jdk/pull/22023
+15. 8348870: Eliminate array bound checks in DecimalDigits https://github.com/openjdk/jdk/pull/23335
 
 ## 2.2 java.io.DataInputStream/DataOutputStream
 1. 8339699: Optimize DataOutputStream writeUTF https://github.com/openjdk/jdk/pull/20886
@@ -38,8 +40,7 @@
 ## 2.4 java.util.UUID
 1. JDK-8310502 : Optimization for j.l.Long.fastUUID() https://github.com/openjdk/jdk/pull/14578
 2. 8311207: Cleanup for Optimization for UUID.toString https://github.com/openjdk/jdk/pull/14745
-3. 8315970: Big-endian issues after JDK-8310929 https://github.com/openjdk/jdk/pull/15652
-4. 8333833: Remove the use of ByteArrayLittleEndian from UUID::toString https://github.com/openjdk/jdk/pull/19610
+3. 8333833: Remove the use of ByteArrayLittleEndian from UUID::toString https://github.com/openjdk/jdk/pull/19610
 
 ## 2.5 java.util.HexFormat
 1. 8316426: Optimization for HexFormat.formatHex https://github.com/openjdk/jdk/pull/15768
