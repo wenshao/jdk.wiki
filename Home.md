@@ -6,9 +6,15 @@
 * Open状态的Pull Request列表 https://github.com/openjdk/jdk/pulls/wenshao
 
 # 2. 被合入的Pull Request列表
-已经合入Pull Request 72个，主要贡献在Java核心库的性能优化，包括Integer/Long/String/StringBuilder等。影响比较大的是 [PR #20273](https://github.com/openjdk/jdk/pull/20273) 8336856: Efficient hidden class-based string concatenation strategy，在JVM Language Summit 2024上被Claes介绍，在JDK 22中成为字符串运算符`+`的缺省实现。。
+详细列表 https://github.com/openjdk/jdk/pulls?q=is%3Apr+author%3Awenshao+is%3Aclosed+label%3Aintegrated
 
-* 详细列表 https://github.com/openjdk/jdk/pulls?q=is%3Apr+author%3Awenshao+is%3Aclosed+label%3Aintegrated
+已经合入Pull Request 72个，主要贡献在Java核心库的性能优化，包括Integer/Long/String/StringBuilder等。
+
+影响比较大的是 [PR #20273](https://github.com/openjdk/jdk/pull/20273) 8336856: Efficient hidden class-based string concatenation strategy，在JVM Language Summit 2024上被Claes介绍，在JDK 22中成为字符串运算符`+`的缺省实现。
+
+对核心库的性能优化主要包括两个方向：
+1. 字符串相关的优化，各种toString和parse，作者在fastjson性能优化过程中积累了很多经验，贡献到OpenJDK中
+2. ClassFile相关，受[Claes Redestad](https://openjdk.org/census#redestad)和[Chen Liang](https://openjdk.org/census#liach) 邀请，在Class File API Preview阶段Release之前做了一系列性能优化。
 
 ## 2.1 java.lang.String/StringBuilder/Integer/Long
 1. Optimization for Integer.toString https://github.com/openjdk/jdk/pull/14699
