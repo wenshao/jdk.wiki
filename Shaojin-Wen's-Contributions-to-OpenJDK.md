@@ -20,10 +20,12 @@
 9. 8338936: StringConcatFactory optimize the construction of MethodType and MethodTypeDesc https://github.com/openjdk/jdk/pull/20704
 10. 8339635: StringConcatFactory optimization for CompactStrings off https://github.com/openjdk/jdk/pull/20722
 11. 8336856: Efficient hidden class-based string concatenation strategy https://github.com/openjdk/jdk/pull/20273
-12. 8342650: Move getChars to DecimalDigits https://github.com/openjdk/jdk/pull/21593
-13. 8343925: [BACKOUT] JDK-8342650 Move getChars to DecimalDigits https://github.com/openjdk/jdk/pull/22012
-14. 8343962: [REDO] Move getChars to DecimalDigits https://github.com/openjdk/jdk/pull/22023
-15. 8348870: Eliminate array bound checks in DecimalDigits https://github.com/openjdk/jdk/pull/23335
+12. 8337245: Fix wrong comment of StringConcatHelper https://github.com/openjdk/jdk/pull/20344
+13. 8342650: Move getChars to DecimalDigits https://github.com/openjdk/jdk/pull/21593
+14. 8343650: Reuse StringLatin1::putCharsAt and StringUTF16::putCharsAt https://github.com/openjdk/jdk/pull/21907
+15. 8343925: [BACKOUT] JDK-8342650 Move getChars to DecimalDigits https://github.com/openjdk/jdk/pull/22012
+16. 8343962: [REDO] Move getChars to DecimalDigits https://github.com/openjdk/jdk/pull/22023
+17. 8348870: Eliminate array bound checks in DecimalDigits https://github.com/openjdk/jdk/pull/23335
 
 ## 2.2 java.io.DataInputStream/DataOutputStream
 1. 8339699: Optimize DataOutputStream writeUTF https://github.com/openjdk/jdk/pull/20886
@@ -89,7 +91,8 @@
 ## 2.8 Other
 1. 8315968: Move java.util.Digits to jdk.internal.util and refactor to reduce duplication https://github.com/openjdk/jdk/pull/15651
 2. 8334342: Add MergeStore JMH benchmarks https://github.com/openjdk/jdk/pull/19734
-3. 8343629: More MergeStore benchmark https://github.com/openjdk/jdk/pull/21659
-4. 8343984: Fix Unsafe address overflow https://github.com/openjdk/jdk/pull/22027
-5. 8344168: Change Unsafe base offset from int to long https://github.com/openjdk/jdk/pull/22095
-6. 8348898: Remove unused OctalDigits to clean up code https://github.com/openjdk/jdk/pull/23338
+3. 8336278: Micro-optimize Replace String.format("%n") to System.lineSeparator https://github.com/openjdk/jdk/pull/20149
+4. 8343629: More MergeStore benchmark https://github.com/openjdk/jdk/pull/21659
+5. 8343984: Fix Unsafe address overflow https://github.com/openjdk/jdk/pull/22027
+6. 8344168: Change Unsafe base offset from int to long https://github.com/openjdk/jdk/pull/22095
+7. 8348898: Remove unused OctalDigits to clean up code https://github.com/openjdk/jdk/pull/23338
