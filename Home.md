@@ -38,7 +38,7 @@
 |17| [23335](https://github.com/openjdk/jdk/pull/23335) | 8348870: Eliminate array bound checks in DecimalDigits |
 
 ## 2.2 java.io.DataInputStream/DataOutputStream
-|  | PR Number | Title |
+|  | PR | Title |
 |-|-|-|
 |1| [20886](https://github.com/openjdk/jdk/pull/20886) | 8339699: Optimize DataOutputStream writeUTF |
 |2| [20903](https://github.com/openjdk/jdk/pull/20903) | 8340232: Optimize DataInputStream::readUTF |
@@ -53,20 +53,20 @@
 |5| [20443](https://github.com/openjdk/jdk/pull/20443) | 8338409: Use record to simplify code |
 
 ## 2.4 java.util.UUID
-|  | PR Number | Title |
+|  | PR | Title |
 |-|-|-|
 |1| [14578](https://github.com/openjdk/jdk/pull/14578) | JDK-8310502 : Optimization for j.l.Long.fastUUID() |
 |2| [14745](https://github.com/openjdk/jdk/pull/14745) | 8311207: Cleanup for Optimization for UUID.toString |
 |3| [19610](https://github.com/openjdk/jdk/pull/19610) | 8333833: Remove the use of ByteArrayLittleEndian from UUID::toString |
 
 ## 2.5 java.util.HexFormat
-|  | PR Number | Title |
+|  | PR | Title |
 |-|-|-|
 |1| [15768](https://github.com/openjdk/jdk/pull/15768) | 8316426: Optimization for HexFormat.formatHex |
 |2| [20060](https://github.com/openjdk/jdk/pull/20060) | 8335802: Improve startup speed HexFormat uses boolean instead of enum |
 
 ## 2.6 java.time LocalDate/LocalTime/LocalDateTime/DateTimeFormatterBuilder
-|  | PR Number | Title |
+|  | PR | Title |
 |-|-|-|
 |1| [20229](https://github.com/openjdk/jdk/pull/20229) | 8336706: Optimize LocalDate.toString with StringBuilder.repeat |
 |2| [20232](https://github.com/openjdk/jdk/pull/20232) | 8336741: Optimize LocalTime.toString with StringBuilder.repeat |
@@ -76,7 +76,7 @@
 |6| [23337](https://github.com/openjdk/jdk/pull/23337) | 8348880: Replace ConcurrentMap with AtomicReferenceArray for ZoneOffset.QUARTER_CACHE |
 
 ## 2.7 ClassFile API
-|  | PR Number | Title |
+|  | PR | Title |
 |-|-|-|
 |1 | [20611](https://github.com/openjdk/jdk/pull/20611) | 8338532: Speed up the ClassFile API MethodTypeDesc#ofDescriptor |
 |2 | [20705](https://github.com/openjdk/jdk/pull/20705) | 8338937: Optimize the string concatenation of ClassDesc |
@@ -110,7 +110,7 @@
 |30| [21367](https://github.com/openjdk/jdk/pull/21367) | 8341581: Optimize BytecodeHelpers validate slot |
 
 ## 2.8 Other
-|  | PR Number | Title |
+|  | PR | Title |
 |-|-|-|
 |1| [15651](https://github.com/openjdk/jdk/pull/15651) | 8315968: Move java.util.Digits to jdk.internal.util and refactor to reduce duplication |
 |2| [19734](https://github.com/openjdk/jdk/pull/19734) | 8334342: Add MergeStore JMH benchmarks |
