@@ -27,6 +27,8 @@
 16. 8343962: [REDO] Move getChars to DecimalDigits https://github.com/openjdk/jdk/pull/22023
 17. 8348870: Eliminate array bound checks in DecimalDigits https://github.com/openjdk/jdk/pull/23335
 
+这里影响比较大的是 [PR #20273](https://github.com/openjdk/jdk/pull/20273) 8336856: Efficient hidden class-based string concatenation strategy，在JVM Language Summit 2024上被Claes作介绍。
+
 ## 2.2 java.io.DataInputStream/DataOutputStream
 1. 8339699: Optimize DataOutputStream writeUTF https://github.com/openjdk/jdk/pull/20886
 2. 8340232: Optimize DataInputStream::readUTF https://github.com/openjdk/jdk/pull/20903
