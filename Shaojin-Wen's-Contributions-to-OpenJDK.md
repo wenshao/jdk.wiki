@@ -1,7 +1,7 @@
 # 1. 个人介绍
 * 姓名 温绍锦
 * 公司 阿里巴巴（阿里云计算平台事业部）
-* 角色 [OpenJDK Committer](https://openjdk.org/census#swen), [开源项目FASTJSON作者](https://github.com/alibaba/fastjson2), [开源项目DRUID作者](https://github.com/alibaba/druid) 
+* 开源项目参与角色 [OpenJDK Committer](https://openjdk.org/census#swen), [开源项目DRUID作者](https://github.com/alibaba/druid), [开源项目FASTJSON作者](https://github.com/alibaba/fastjson2) [开源项目FASTJSON2作者](https://github.com/alibaba/fastjson2)
 
 # 2. 被合入的Pull Request列表
 目前已经合入的Pull Request 70+，主要贡献在Java核心库，包括Integer/Long/String/StringBuilder等，主要的贡献方式性能优化。
