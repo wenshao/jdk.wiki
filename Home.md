@@ -14,7 +14,7 @@
 
 对核心库的性能优化主要包括两个方向：
 1. 字符串相关的优化，各种toString和parse，作者在fastjson性能优化过程中积累了很多经验，贡献到OpenJDK中
-2. ClassFile相关，受[Claes Redestad](https://openjdk.org/census#redestad)和[Chen Liang](https://openjdk.org/census#liach) 邀请，在Class File API Preview阶段Release之前做了一系列性能优化。
+2. ClassFile相关，在Class File API Preview阶段Release之前做了一系列性能优化，解决因为Class File API替换ASM导致的jvm启动性能问题。
 
 ## 2.1 java.lang.String/StringBuilder/Integer/Long
 |  | PR Number | Title |
