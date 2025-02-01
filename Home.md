@@ -6,7 +6,7 @@
 * Open状态的Pull Request列表 https://github.com/openjdk/jdk/pulls/wenshao
 
 # 2. 被合入的Pull Request列表
-已经合入Pull Request 72个，主要贡献在Java核心库的性能优化，包括Integer/Long/String/StringBuilder等。
+已经合入Pull Request 72个，主要贡献在Java核心库的性能优化，包括Integer/Long/String/StringBuilder等。影响比较大的是 [PR #20273](https://github.com/openjdk/jdk/pull/20273) 8336856: Efficient hidden class-based string concatenation strategy，在JVM Language Summit 2024上被Claes介绍，在JDK 22中成为字符串运算符`+`的缺省实现。。
 
 * 详细列表 https://github.com/openjdk/jdk/pulls?q=is%3Apr+author%3Awenshao+is%3Aclosed+label%3Aintegrated
 
@@ -28,8 +28,6 @@
 15. 8343925: [BACKOUT] JDK-8342650 Move getChars to DecimalDigits https://github.com/openjdk/jdk/pull/22012
 16. 8343962: [REDO] Move getChars to DecimalDigits https://github.com/openjdk/jdk/pull/22023
 17. 8348870: Eliminate array bound checks in DecimalDigits https://github.com/openjdk/jdk/pull/23335
-
-这里影响比较大的是 [PR #20273](https://github.com/openjdk/jdk/pull/20273) 8336856: Efficient hidden class-based string concatenation strategy，在JVM Language Summit 2024上被Claes作介绍。
 
 ## 2.2 java.io.DataInputStream/DataOutputStream
 1. 8339699: Optimize DataOutputStream writeUTF https://github.com/openjdk/jdk/pull/20886
