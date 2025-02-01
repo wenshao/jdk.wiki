@@ -78,36 +78,36 @@
 ## 2.7 ClassFile API
 |  | PR Number | Title |
 |-|-|-|
-|1| [20611](https://github.com/openjdk/jdk/pull/20611) | 8338532: Speed up the ClassFile API MethodTypeDesc#ofDescriptor |
-|2| [20705](https://github.com/openjdk/jdk/pull/20705) | 8338937: Optimize the string concatenation of ClassDesc |
-|3| [21183](https://github.com/openjdk/jdk/pull/21183) | 8341006: Optimize StackMapGenerator detect frames |
-|4| [21137](https://github.com/openjdk/jdk/pull/21137) | 8340708: Optimize StackMapGenerator::processMethod |
-|5| [21121](https://github.com/openjdk/jdk/pull/21121) | 8340587: Optimize StackMapGenerator$Frame::checkAssignableTo |
-|6| [21118](https://github.com/openjdk/jdk/pull/21118) | 8340710: Optimize DirectClassBuilder::build |
-|7| [21106](https://github.com/openjdk/jdk/pull/21106) | 8340544: Optimize setLocalsFromArg |
-|8| [20780](https://github.com/openjdk/jdk/pull/20780) | 8339317: Optimize ClassFile writeBuffer |
-|9| [20772](https://github.com/openjdk/jdk/pull/20772) | 8339290: Optimize ClassFile Utf8EntryImpl#writeTo |
-|10| [20767](https://github.com/openjdk/jdk/pull/20767) | 8339320: Optimize ClassFile Utf8EntryImpl#inflate |
-|11| [20761](https://github.com/openjdk/jdk/pull/20761) | 8339217: Optimize ClassFile API loadConstant |
-|12| [20756](https://github.com/openjdk/jdk/pull/20756) | 8339205: Optimize StackMapGenerator |
-|13| [20748](https://github.com/openjdk/jdk/pull/20748) | 8339196: Optimize BufWriterImpl#writeU1/U2/Int/Long |
-|14| [20747](https://github.com/openjdk/jdk/pull/20747) | 8339168: Optimize ClassFile Util slotSize |
-|15| [20739](https://github.com/openjdk/jdk/pull/20739) | 8339401: Optimize ClassFile load and store instructions |
-|16| [21860](https://github.com/openjdk/jdk/pull/21860) | 8343500: Optimize ArrayClassDescImpl computeDescriptor |
-|17| [21482](https://github.com/openjdk/jdk/pull/21482) | 8342336: Optimize ClassFile imports |
-|18| [21440](https://github.com/openjdk/jdk/pull/21440) | 8341900: Optimize DirectCodeBuilder writeBody |
-|19| [21437](https://github.com/openjdk/jdk/pull/21437) | 8341906: Optimize ClassFile writing BufBuffer |
-|20| [21425](https://github.com/openjdk/jdk/pull/21425) | 8341859: Optimize ClassFile Benchmark Write |
-|21| [21399](https://github.com/openjdk/jdk/pull/21399) | 8341755: Optimize argNames in InnerClassLambdaMetafactory |
-|22| [21373](https://github.com/openjdk/jdk/pull/21373) | 8341664: ReferenceClassDescImpl cache internalName |
-|23| [21367](https://github.com/openjdk/jdk/pull/21367) | 8341581: Optimize BytecodeHelpers validate slot |
-|24| [21355](https://github.com/openjdk/jdk/pull/21355) | 8341548: More concise use of classfile API |
-|25| [21345](https://github.com/openjdk/jdk/pull/21345) | 8341510: Optimize StackMapGenerator::processFieldInstructions |
-|26| [21344](https://github.com/openjdk/jdk/pull/21344) | 8341512: Optimize StackMapGenerator::processInvokeInstructions |
-|27| [21300](https://github.com/openjdk/jdk/pull/21300) | 8341415: Optimize RawBytecodeHelper::next |
-|28| [21259](https://github.com/openjdk/jdk/pull/21259) | 8341199: Use ClassFile's new API loadConstant(int) |
-|29| [21243](https://github.com/openjdk/jdk/pull/21243) | 8341141: Optimize DirectCodeBuilder |
-|30| [21227](https://github.com/openjdk/jdk/pull/21227) | 8341136: Optimize StackMapGenerator::trimAndCompress |
+|1 | [20611](https://github.com/openjdk/jdk/pull/20611) | 8338532: Speed up the ClassFile API MethodTypeDesc#ofDescriptor |
+|2 | [20705](https://github.com/openjdk/jdk/pull/20705) | 8338937: Optimize the string concatenation of ClassDesc |
+|3 | [20739](https://github.com/openjdk/jdk/pull/20739) | 8339401: Optimize ClassFile load and store instructions |
+|4 | [20747](https://github.com/openjdk/jdk/pull/20747) | 8339168: Optimize ClassFile Util slotSize |
+|5 | [20748](https://github.com/openjdk/jdk/pull/20748) | 8339196: Optimize BufWriterImpl#writeU1/U2/Int/Long |
+|6 | [20756](https://github.com/openjdk/jdk/pull/20756) | 8339205: Optimize StackMapGenerator |
+|7 | [20761](https://github.com/openjdk/jdk/pull/20761) | 8339217: Optimize ClassFile API loadConstant |
+|8 | [20767](https://github.com/openjdk/jdk/pull/20767) | 8339320: Optimize ClassFile Utf8EntryImpl#inflate |
+|9 | [20772](https://github.com/openjdk/jdk/pull/20772) | 8339290: Optimize ClassFile Utf8EntryImpl#writeTo |
+|10| [20780](https://github.com/openjdk/jdk/pull/20780) | 8339317: Optimize ClassFile writeBuffer |
+|11| [21106](https://github.com/openjdk/jdk/pull/21106) | 8340544: Optimize setLocalsFromArg |
+|12| [21118](https://github.com/openjdk/jdk/pull/21118) | 8340710: Optimize DirectClassBuilder::build |
+|13| [21121](https://github.com/openjdk/jdk/pull/21121) | 8340587: Optimize StackMapGenerator$Frame::checkAssignableTo |
+|14| [21137](https://github.com/openjdk/jdk/pull/21137) | 8340708: Optimize StackMapGenerator::processMethod |
+|15| [21183](https://github.com/openjdk/jdk/pull/21183) | 8341006: Optimize StackMapGenerator detect frames |
+|16| [21227](https://github.com/openjdk/jdk/pull/21227) | 8341136: Optimize StackMapGenerator::trimAndCompress |
+|17| [21373](https://github.com/openjdk/jdk/pull/21373) | 8341664: ReferenceClassDescImpl cache internalName |
+|18| [21399](https://github.com/openjdk/jdk/pull/21399) | 8341755: Optimize argNames in InnerClassLambdaMetafactory |
+|19| [21425](https://github.com/openjdk/jdk/pull/21425) | 8341859: Optimize ClassFile Benchmark Write |
+|20| [21437](https://github.com/openjdk/jdk/pull/21437) | 8341906: Optimize ClassFile writing BufBuffer |
+|21| [21440](https://github.com/openjdk/jdk/pull/21440) | 8341900: Optimize DirectCodeBuilder writeBody |
+|22| [21482](https://github.com/openjdk/jdk/pull/21482) | 8342336: Optimize ClassFile imports |
+|23| [21860](https://github.com/openjdk/jdk/pull/21860) | 8343500: Optimize ArrayClassDescImpl computeDescriptor |
+|24| [21300](https://github.com/openjdk/jdk/pull/21300) | 8341415: Optimize RawBytecodeHelper::next |
+|25| [21243](https://github.com/openjdk/jdk/pull/21243) | 8341141: Optimize DirectCodeBuilder |
+|26| [21259](https://github.com/openjdk/jdk/pull/21259) | 8341199: Use ClassFile's new API loadConstant(int) |
+|27| [21344](https://github.com/openjdk/jdk/pull/21344) | 8341512: Optimize StackMapGenerator::processInvokeInstructions |
+|28| [21345](https://github.com/openjdk/jdk/pull/21345) | 8341510: Optimize StackMapGenerator::processFieldInstructions |
+|29| [21355](https://github.com/openjdk/jdk/pull/21355) | 8341548: More concise use of classfile API |
+|30| [21367](https://github.com/openjdk/jdk/pull/21367) | 8341581: Optimize BytecodeHelpers validate slot |
 
 ## 2.8 Other
 |  | PR Number | Title |
