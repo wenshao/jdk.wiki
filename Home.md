@@ -3,6 +3,7 @@
 * 公司 阿里巴巴（阿里云计算平台事业部）
 * 参与角色 [OpenJDK Committer](https://openjdk.org/census#swen)
 * 其他开源项目 [开源项目DRUID作者](https://github.com/alibaba/druid), [开源项目FASTJSON作者](https://github.com/alibaba/fastjson2) [开源项目FASTJSON2作者](https://github.com/alibaba/fastjson2)
+* 正在提交的PR列表 https://github.com/openjdk/jdk/pulls/wenshao
 
 # 2. 被合入的Pull Request列表
 已经合入Pull Request 72个，主要贡献在Java核心库的性能优化，包括Integer/Long/String/StringBuilder等。
