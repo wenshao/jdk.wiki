@@ -58,6 +58,7 @@
 |1| [14578](https://github.com/openjdk/jdk/pull/14578) | JDK-8310502 : Optimization for j.l.Long.fastUUID() |
 |2| [14745](https://github.com/openjdk/jdk/pull/14745) | 8311207: Cleanup for Optimization for UUID.toString |
 |3| [19610](https://github.com/openjdk/jdk/pull/19610) | 8333833: Remove the use of ByteArrayLittleEndian from UUID::toString |
+|4| [22928](https://github.com/openjdk/jdk/pull/22928) | 8353741: Eliminate table lookup in UUID.toString |
 
 ## 2.5 java.util.HexFormat
 |  | PR | Title |
