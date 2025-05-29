@@ -36,6 +36,7 @@
 |15| [22012](https://github.com/openjdk/jdk/pull/22012) | 8343925: [BACKOUT] JDK-8342650 Move getChars to DecimalDigits
 |16| [22023](https://github.com/openjdk/jdk/pull/22023) | 8343962: [REDO] Move getChars to DecimalDigits |
 |17| [23335](https://github.com/openjdk/jdk/pull/23335) | 8348870: Eliminate array bound checks in DecimalDigits |
+|18| [25426](https://github.com/openjdk/jdk/pull/25426) | 8357685: Change the type of Integer::digits from char[] to byte[] |
 
 ## 2.2 java.io.DataInputStream/DataOutputStream
 |  | PR | Title |
