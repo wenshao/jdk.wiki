@@ -121,3 +121,5 @@
 |5| [22027](https://github.com/openjdk/jdk/pull/22027) | 8343984: Fix Unsafe address overflow |
 |6| [22095](https://github.com/openjdk/jdk/pull/22095) | 8344168: Change Unsafe base offset from int to long |
 |7| [23338](https://github.com/openjdk/jdk/pull/23338) | 8348898: Remove unused OctalDigits to clean up code |
+| | [25258](https://github.com/openjdk/jdk/pull/25258) | 8357081: Removed unused methods of HexDigits |
+|8| [25288](https://github.com/openjdk/jdk/pull/25288) | 8357681: Fixed the DigitList::toString method causing incorrect results during debugging |
