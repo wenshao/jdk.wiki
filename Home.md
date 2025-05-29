@@ -8,7 +8,7 @@
 # 2. 被合入的Pull Request列表
 详细列表 https://github.com/openjdk/jdk/pulls?q=is%3Apr+author%3Awenshao+is%3Aclosed+label%3Aintegrated
 
-已经合入Pull Request 72个，主要贡献在Java核心库的性能优化，包括Integer/Long/String/StringBuilder等。
+已经合入Pull Request 83个，主要贡献在Java核心库的性能优化，包括Integer/Long/String/StringBuilder等。
 
 影响最大的是 [PR #20273](https://github.com/openjdk/jdk/pull/20273) 8336856: Efficient hidden class-based string concatenation strategy，在JVM Language Summit 2024上被Claes介绍，在JDK 22中成为字符串运算符`+`的缺省实现。
 
