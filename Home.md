@@ -127,4 +127,4 @@
 |10| [25246](https://github.com/openjdk/jdk/pull/25246) | 8357063: Document preconditions for DecimalDigits methods |
 |11| [25258](https://github.com/openjdk/jdk/pull/25258) | 8357081: Removed unused methods of HexDigits |
 |12| [25288](https://github.com/openjdk/jdk/pull/25288) | 8357681: Fixed the DigitList::toString method causing incorrect results during debugging |
-|13 | [25430] https://github.com/openjdk/jdk/pull/25430 | 8357690: Add @Stable and final to java.lang.CharacterDataLatin1 and other CharacterData classes |
+|13 | [25430](https://github.com/openjdk/jdk/pull/25430) | 8357690: Add @Stable and final to java.lang.CharacterDataLatin1 and other CharacterData classes |
