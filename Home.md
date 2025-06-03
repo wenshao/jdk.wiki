@@ -122,9 +122,10 @@
 |5| [22027](https://github.com/openjdk/jdk/pull/22027) | 8343984: Fix Unsafe address overflow |
 |6| [22095](https://github.com/openjdk/jdk/pull/22095) | 8344168: Change Unsafe base offset from int to long |
 |7| [23338](https://github.com/openjdk/jdk/pull/23338) | 8348898: Remove unused OctalDigits to clean up code |
-|8| [24987](https://github.com/openjdk/jdk/pull/24987) | 8356036: (fs) FileKey.hashCode and UnixFileStore.hashCode implementations can use Long.hashCode |
-|9| [24989](https://github.com/openjdk/jdk/pull/24989) | 8356605: JRSUIControl.hashCode and JRSUIState.hashCode can use Long.hashCode|
-|10| [25246](https://github.com/openjdk/jdk/pull/25246) | 8357063: Document preconditions for DecimalDigits methods |
-|11| [25258](https://github.com/openjdk/jdk/pull/25258) | 8357081: Removed unused methods of HexDigits |
-|12| [25288](https://github.com/openjdk/jdk/pull/25288) | 8357681: Fixed the DigitList::toString method causing incorrect results during debugging |
-|13 | [25430](https://github.com/openjdk/jdk/pull/25430) | 8357690: Add @Stable and final to java.lang.CharacterDataLatin1 and other CharacterData classes |
+|8| [24971](https://github.com/openjdk/jdk/pull/24971) | 8356021: Use Double::hashCode in java.util.Locale::hashCode |
+|9| [24987](https://github.com/openjdk/jdk/pull/24987) | 8356036: (fs) FileKey.hashCode and UnixFileStore.hashCode implementations can use Long.hashCode |
+|10| [24989](https://github.com/openjdk/jdk/pull/24989) | 8356605: JRSUIControl.hashCode and JRSUIState.hashCode can use Long.hashCode|
+|11| [25246](https://github.com/openjdk/jdk/pull/25246) | 8357063: Document preconditions for DecimalDigits methods |
+|12| [25258](https://github.com/openjdk/jdk/pull/25258) | 8357081: Removed unused methods of HexDigits |
+|13| [25288](https://github.com/openjdk/jdk/pull/25288) | 8357681: Fixed the DigitList::toString method causing incorrect results during debugging |
+|14 | [25430](https://github.com/openjdk/jdk/pull/25430) | 8357690: Add @Stable and final to java.lang.CharacterDataLatin1 and other CharacterData classes |
