@@ -75,8 +75,10 @@
 |2| [20232](https://github.com/openjdk/jdk/pull/20232) | 8336741: Optimize LocalTime.toString with StringBuilder.repeat |
 |3| [20245](https://github.com/openjdk/jdk/pull/20245) | 8336792: DateTimeFormatterBuilder append zeros based on StringBuilder.repeat  |
 |4| [20321](https://github.com/openjdk/jdk/pull/20321) | 8337168: Optimize LocalDateTime.toString |
-|5| [20368](https://github.com/openjdk/jdk/pull/20368) | 8337832: Optimize datetime toString |
-|6| [23337](https://github.com/openjdk/jdk/pull/23337) | 8348880: Replace ConcurrentMap with AtomicReferenceArray for ZoneOffset.QUARTER_CACHE |
+|5| [20353](https://github.com/openjdk/jdk/pull/20353) | 8337279: Share StringBuilder to format instant |
+|6| [20368](https://github.com/openjdk/jdk/pull/20368) | 8337832: Optimize datetime toString |
+|7| [23337](https://github.com/openjdk/jdk/pull/23337) | 8348880: Replace ConcurrentMap with AtomicReferenceArray for ZoneOffset.QUARTER_CACHE |
+
 
 ## 2.7 ClassFile API
 |  | PR | Title |
@@ -122,10 +124,13 @@
 |5| [22027](https://github.com/openjdk/jdk/pull/22027) | 8343984: Fix Unsafe address overflow |
 |6| [22095](https://github.com/openjdk/jdk/pull/22095) | 8344168: Change Unsafe base offset from int to long |
 |7| [23338](https://github.com/openjdk/jdk/pull/23338) | 8348898: Remove unused OctalDigits to clean up code |
-|8| [24971](https://github.com/openjdk/jdk/pull/24971) | 8356021: Use Double::hashCode in java.util.Locale::hashCode |
-|9| [24987](https://github.com/openjdk/jdk/pull/24987) | 8356036: (fs) FileKey.hashCode and UnixFileStore.hashCode implementations can use Long.hashCode |
-|10| [24989](https://github.com/openjdk/jdk/pull/24989) | 8356605: JRSUIControl.hashCode and JRSUIState.hashCode can use Long.hashCode|
-|11| [25246](https://github.com/openjdk/jdk/pull/25246) | 8357063: Document preconditions for DecimalDigits methods |
-|12| [25258](https://github.com/openjdk/jdk/pull/25258) | 8357081: Removed unused methods of HexDigits |
-|13| [25288](https://github.com/openjdk/jdk/pull/25288) | 8357681: Fixed the DigitList::toString method causing incorrect results during debugging |
-|14 | [25430](https://github.com/openjdk/jdk/pull/25430) | 8357690: Add @Stable and final to java.lang.CharacterDataLatin1 and other CharacterData classes |
+|8| [23411](https://github.com/openjdk/jdk/pull/23411) | 8349400: Improve startup speed via eliminating nested classes |
+|9| [24971](https://github.com/openjdk/jdk/pull/24971) | 8356021: Use Double::hashCode in java.util.Locale::hashCode |
+|10| [24987](https://github.com/openjdk/jdk/pull/24987) | 8356036: (fs) FileKey.hashCode and UnixFileStore.hashCode implementations can use Long.hashCode |
+|11| [24989](https://github.com/openjdk/jdk/pull/24989) | 8356605: JRSUIControl.hashCode and JRSUIState.hashCode can use Long.hashCode|
+|12| [25246](https://github.com/openjdk/jdk/pull/25246) | 8357063: Document preconditions for DecimalDigits methods |
+|13| [25258](https://github.com/openjdk/jdk/pull/25258) | 8357081: Removed unused methods of HexDigits |
+|14| [25288](https://github.com/openjdk/jdk/pull/25288) | 8357681: Fixed the DigitList::toString method causing incorrect results during debugging |
+|15 | [25430](https://github.com/openjdk/jdk/pull/25430) | 8357690: Add @Stable and final to java.lang.CharacterDataLatin1 and other CharacterData classes |
+|16 | [24796](https://github.com/openjdk/jdk/pull/24796) | 8355300: Add final to BitSieve |
+
