@@ -19,7 +19,7 @@
 ## 2.1 java.lang.String/StringBuilder/Integer/Long
 |  | PR Number | Title |
 |-|-|-|
-|1| [14699](https://github.com/openjdk/jdk/pull/14699) | Optimization for Integer.toString |
+|1| [14699](https://github.com/openjdk/jdk/pull/14699) | 8310929: Optimization for Integer.toString |
 |2| [14751](https://github.com/openjdk/jdk/pull/14751) |8311220: Optimization for StringLatin UpperLower  |
 |3| [15652](https://github.com/openjdk/jdk/pull/15652) |8315970: Big-endian issues after JDK-8310929 |
 |4| [19626](https://github.com/openjdk/jdk/pull/19626) | 8333893: Optimization for StringBuilder append boolean & null |
