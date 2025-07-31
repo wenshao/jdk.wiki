@@ -38,6 +38,8 @@
 |17| [23335](https://github.com/openjdk/jdk/pull/23335) | 8348870: Eliminate array bound checks in DecimalDigits |
 |18| [24788](https://github.com/openjdk/jdk/pull/24788) | 8355240: Remove unused Import in StringUTF16 |
 |19| [25426](https://github.com/openjdk/jdk/pull/25426) | 8357685: Change the type of Integer::digits from char[] to byte[] |
+|20| [25290](https://github.com/openjdk/jdk/pull/25290) | 8357289: Break down the String constructor into smaller methods |
+|21| [24773](https://github.com/openjdk/jdk/pull/24773) | 8355177: Speed up StringBuilder::append(char[]) via Unsafe::copyMemory |
 
 ## 2.2 java.io.DataInputStream/DataOutputStream
 |  | PR | Title |
@@ -133,4 +135,5 @@
 |14| [25288](https://github.com/openjdk/jdk/pull/25288) | 8357681: Fixed the DigitList::toString method causing incorrect results during debugging |
 |15 | [25430](https://github.com/openjdk/jdk/pull/25430) | 8357690: Add @Stable and final to java.lang.CharacterDataLatin1 and other CharacterData classes |
 |16 | [24796](https://github.com/openjdk/jdk/pull/24796) | 8355300: Add final to BitSieve |
+|17 | [25437](https://github.com/openjdk/jdk/pull/25437) | 8357913: Add @Stable to BigInteger and BigDecimal |
 
