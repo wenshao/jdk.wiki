@@ -26,7 +26,7 @@ AbstractStringBuilder.java 增加
             value[count    ] = (byte) c1;
             value[count + 1] = (byte) c2;
         } else {
-            StringUTF16.putChar(value, count          , c1);
+            StringUTF16.putChar(value, count    , c1);
             StringUTF16.putChar(value, count + 1, c2);
         }
         this.count = count + 2;
@@ -48,7 +48,7 @@ AbstractStringBuilder.java 增加
             value[count + 2] = (byte) c3;
             value[count + 3] = (byte) c4;
         } else {
-            StringUTF16.putChar(value, count          , c1);
+            StringUTF16.putChar(value, count    , c1);
             StringUTF16.putChar(value, count + 1, c2);
             StringUTF16.putChar(value, count + 2, c3);
             StringUTF16.putChar(value, count + 3, c4);
