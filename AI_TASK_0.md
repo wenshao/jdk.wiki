@@ -76,4 +76,4 @@ AbstractStringBuilder.java 增加
 使用 ~/git/jtreg/build/images/jtreg 运行make test-tier1 通过测试
 
 # step 7
-增加JMH，证明带来性能的提升。
+增加JMH，提供修改前和修改后的数字，证明带来性能的提升。
