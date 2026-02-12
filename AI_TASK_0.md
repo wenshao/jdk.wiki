@@ -72,6 +72,8 @@ AbstractStringBuilder.java 增加
 # step 5
 重构jdk.internal.util.DecimalDigits的appendPair/appendQuad方法，使用append(char)实现，并且编写IR测试，验证优化被触发，MergeStore被触发。
 
-
 # step 6
+运行make test-tier1 通过测试
+
+# step 7
 增加JMH，证明带来性能的提升。
