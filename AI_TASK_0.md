@@ -57,6 +57,7 @@ AbstractStringBuilder.java 增加
         return this;
     }
 ```
+注意，这些方法都不能是public。
 
 # step 3
 修改JVM优化器的代码， 能够做如下优化：
@@ -68,9 +69,13 @@ AbstractStringBuilder.java 增加
 # step 4
 编写IR Test构建验证代码，证明这个优化能够被触发。并且MergeStore起作用
 
+使用make test运行生成的Test，验证通过。
+
 
 # step 5
-重构jdk.internal.util.DecimalDigits的appendPair/appendQuad方法，使用append(char)实现，并且编写IR测试，验证优化被触发，MergeStore被触发。
+重构jdk.internal.util.DecimalDigits的appendPair/appendQuad方法，使用调用多次append(char)实现，并且编写IR测试，验证优化被触发，MergeStore被触发。
+
+使用make test运行生成的Test，验证通过。
 
 # step 6
 使用 ~/git/jtreg/build/images/jtreg 运行make test-tier1 通过测试
