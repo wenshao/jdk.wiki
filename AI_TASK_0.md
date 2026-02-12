@@ -78,7 +78,15 @@ AbstractStringBuilder.java 增加
 使用make test运行生成的Test，验证通过。
 
 # step 6
-使用 ~/git/jtreg/build/images/jtreg 运行make test-tier1 通过测试
+检查修改过的文件Copyright 2026
 
 # step 7
+使用 ~/git/jtreg/build/images/jtreg 运行make test-tier1 通过测试
+
+# step 8
 增加JMH，提供修改前和修改后的数字，证明带来性能的提升。
+
+
+===
+22:47 start
+23:33 完成代码，开始跑tier-1
