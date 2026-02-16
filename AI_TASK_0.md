@@ -71,11 +71,15 @@ AbstractStringBuilder.java 增加
 
 使用make test运行生成的Test，验证通过。
 
+构造测试程序，增加JVM启动参数 -XX:+UnlockDiagnosticVMOptions -XX:CompileCommand=TraceMergeStores,java.lang.AbstractStringBuilder::append,SUCCESS 看打印信息确认MergeStore起作用
+
 
 # step 5
 重构jdk.internal.util.DecimalDigits的appendPair/appendQuad方法，使用调用多次append(char)实现，并且编写IR测试，验证优化被触发，MergeStore被触发。
 
 使用make test运行生成的Test，验证通过。
+
+构造测试程序，增加JVM启动参数 -XX:+UnlockDiagnosticVMOptions -XX:CompileCommand=TraceMergeStores,jdk.internal.util.DecimalDigits的appendPair,SUCCESS 看打印信息确认MergeStore起作用
 
 # step 6
 检查修改过的文件Copyright 2026
