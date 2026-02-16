@@ -89,8 +89,3 @@ AbstractStringBuilder.java 增加
 
 # step 8
 增加JMH，提供修改前和修改后的数字，证明带来性能的提升。
-
-
-===
-22:47 start
-23:33 完成代码，开始跑tier-1
